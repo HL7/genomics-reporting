@@ -144,7 +144,7 @@ Description: "Example for HER2 by immunoassay"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/molecular-biomarker"
 * status = #final "final"
 * category[labCategory] = $OBSCAT#laboratory
-* code = $LNC#72382-5 "HER2 [Units/volume] in Tissue by Immunoassay"
+* code = $LNC#72382-5 "HER2 Ag [Units/volume] in Tissue by Immunoassay"
 * subject = Reference(CGPatientExample01)
 * effectiveDateTime = "2019-04-01"
 * performer = Reference(ExampleOrg)

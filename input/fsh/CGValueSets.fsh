@@ -261,7 +261,7 @@ This value set includes content from SNOMED CT, which is copyright © 2002+ Inte
 // that may only be available as a fragment on some terminology servers, potentially causing
 // expansion warnings. This is expected and acceptable for this use case.
 * $LNC#85337-4 "Estrogen receptor Ag [Presence] in Breast cancer specimen by Immune stain"
-* $LNC#72382-5 "HER2 [Units/volume] in Tissue by Immunoassay"
+* $LNC#72382-5 "HER2 Ag [Units/volume] in Tissue by Immunoassay"
 * $LNC#77637-7 "HLA-A and B and C (class I) IgG panel [Identifier] - Serum or Plasma by Immunoassay"
 * $LNC#40557-1 "Progesterone receptor Ag [Presence] in Tissue by Immune stain"
 * $LNC#85147-7 "PD-L1 by clone 22C3 in Tissue by Immune stain Report"

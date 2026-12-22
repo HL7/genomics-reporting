@@ -23,7 +23,7 @@ This profile defines a common set of elements for other Implications:
 - `knowledge-base (component)` indicates the database from which the annotation is derived. Annotations are obtained from different knowledge bases (e.g. [Clinvar](https://www.ncbi.nlm.nih.gov/clinvar/), [gnomAD](https://gnomad.broadinstitute.org/), [1000 Genomes](https://www.internationalgenome.org/)). Knowledge bases continue to evolve, with new ones being developed, and existing ones being updated/revised.
 - `annotation-pipeline (component)` indicates the name of the data pipeline that processed the genomic data file.
 
-#### evidence-level versus clinical-significance
+### evidence-level versus clinical-significance
 
 **evidence-level**: The amount of observed support for the association between an implication and a variant / haplotype / genotype / biomarker. There are dozens if not hundreds of evidence-level value sets, generally providing an ordinal range of codes from low evidence (e.g. 'predicted', 'case report', '1-star') to high evidence (e.g. 'professional society guideline', 'expert panel consensus', '1A').
 
@@ -42,7 +42,7 @@ Examples of other code sets for evidence-level and clinical-significance:
 - [CIViC Evidence](https://civic.readthedocs.io/en/latest/model/evidence/overview.html)
 - [CIViC Significance](https://civic.readthedocs.io/en/latest/model/evidence/significance.html)
 
-#### Differentiating AND vs OR
+### Differentiating AND vs OR
 
 There are several cases where it is necessary to differentiate 'AND' conditions (e.g. both drug X AND drug Y, in combination, are indicated in the presence of a variant) vs. 'OR' conditions (e.g., either drug X OR drug Y are indicated in the presence of a variant).
 
