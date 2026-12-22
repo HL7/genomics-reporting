@@ -99,7 +99,7 @@ Description: "Determine if simple variants are present that overlap range(s)."
     * max = "*"
     * documentation = "If includeVariants=true then include variants in the range. Variants must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant] and minimally include valueCodeableConcept; component:genomic-ref-seq; component:ref-allele; component:alt-allele; component:coordinate-system (valued with '0-based interval counting'); component:exact-start-end."
     * type = #Observation
-    * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+    * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
   * part[+]
     * name = #sequencePhaseRelationship
     * use = #out
@@ -107,7 +107,7 @@ Description: "Determine if simple variants are present that overlap range(s)."
     * max = "*"
     * documentation = "If includePhasing=true and includeVariants=true then include sequence-phase-relationships between returned variants. Sequence phase relationships must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition-sequence-phase-relationship.html] and minimally include valueCodeableConcept and 2..2 derivedFrom:variant references."
     * type = #Observation
-    * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+    * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
 
 Instance: find-subject-specific-variants
 InstanceOf: OperationDefinition
@@ -196,7 +196,7 @@ Description: "Determine if specified simple variants are present."
     * max = "*"
     * documentation = "Variants must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant] and minimally include valueCodeableConcept; component:genomic-ref-seq; component:ref-allele; component:alt-allele; component:coordinate-system (valued with '0-based interval counting'); component:exact-start-end."
     * type = #Observation
-    * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+    * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
 
 Instance: find-subject-structural-intersecting-variants
 InstanceOf: OperationDefinition
@@ -293,7 +293,7 @@ Description: "Determine if structural variants are present that overlap range(s)
     * max = "*"
     * documentation = "If includeVariants=true then include variants that intersect the range. Variants must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant] and minimally include valueCodeableConcept; component:coding-change-type; component:genomic-ref-seq; component:coordinate-system (valued with '0-based interval counting'); components outer-start-end and/or inner-start-end."
     * type = #Observation
-    * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+    * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
 
 Instance: find-subject-structural-subsuming-variants
 InstanceOf: OperationDefinition
@@ -390,7 +390,7 @@ Description: "Determine if structural variants are present that fully subsume a 
     * max = "*"
     * documentation = "If includeVariants=true then include variants that subsume the range. Variants must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant] and minimally include valueCodeableConcept; component:coding-change-type; component:genomic-ref-seq; component:coordinate-system (valued with '0-based interval counting'); components outer-start-end and/or inner-start-end."
     * type = #Observation
-    * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+    * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
 
 Instance: find-subject-haplotypes
 InstanceOf: OperationDefinition
@@ -688,7 +688,7 @@ Description: "Retrieves genetic therapeutic implications for variants/haplotypes
   * max = "*"
   * documentation = "Variants must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant]."
   * type = #Observation
-  * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+  * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
 * parameter[+]
   * name = #haplotype
   * use = #out
@@ -798,7 +798,7 @@ Description: "Retrieves genetic diagnostic implications for variants."
   * max = "*"
   * documentation = "Variants must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant]."
   * type = #Observation
-  * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+  * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
 
 Instance: find-subject-molecular-consequences
 InstanceOf: OperationDefinition
@@ -892,7 +892,7 @@ Description: "Retrieves molecular consequences of a DNA variant."
   * max = "*"
   * documentation = "Variants must conform to [Profile: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant]."
   * type = #Observation
-  * extension[$operation-allowed-type].valueUri = Canonical(Variant)
+  * extension[$operation-allowed-type].valueUri = Canonical(DNAVariant)
 
 Instance: find-population-specific-variants
 InstanceOf: OperationDefinition

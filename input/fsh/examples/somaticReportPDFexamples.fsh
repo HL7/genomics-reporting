@@ -50,7 +50,7 @@
 //* entry[+].resource = performingOrganization
 
 Instance: NOTCH1-uncertain-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for NOTCH1 uncertain"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -82,7 +82,7 @@ Description: "Example for NOTCH1 uncertain"
 * component[sample-allelic-frequency][=].valueQuantity.unit = "decimal"
 
 Instance: ZFHX3-uncertain-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for ZFHX3 uncertain"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -114,7 +114,7 @@ Description: "Example for ZFHX3 uncertain"
 * component[sample-allelic-frequency][=].valueQuantity.unit = "decimal"
 
 Instance: MSH2-del-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for MSH2 deletion"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -148,7 +148,7 @@ Description: "Example for MSH2 deletion"
 
 //NTHL1_snv
 Instance: NTHL1-snv-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for NTHL1 SNV"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -181,7 +181,7 @@ Description: "Example for NTHL1 SNV"
 //* component[sample-allelic-frequency][=].valueQuantity.unit =
 
 Instance: STAG2-insertion-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for STAG2 insertion"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -213,7 +213,7 @@ Description: "Example for STAG2 insertion"
 * component[sample-allelic-frequency][=].valueQuantity.unit = "decimal"
 
 Instance: ATR-insertion-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for ATR insertion"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -247,7 +247,7 @@ Description: "Example for ATR insertion"
 * component[conclusion-string].valueString = "Gene: ATR; Exon: 14; Nucleotide: NM_001184.4:c.2878_2879insAGTAA; Genomic Location: NC_000003.11:g.142269071_142269072insTTACT; Amino acid: NP_001175.2:p.R960fs*2; Function: loss; Assessment: Likely Pathogenic; Classification: Tier 2C; Allele Fraction: 5.34% (of 131 reads); Variation: Insertion; Interpretation: The protein encoded by this gene is a serine/threonine kinase and DNA damage sensor, activating cell cycle checkpoint signaling upon DNA stress. The encoded protein can phosphorylate and activate several proteins involved ... more"
 
 Instance: EGFR-L858R-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for EGFR L858R"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -280,7 +280,7 @@ Description: "Example for EGFR L858R"
 * component[sample-allelic-frequency][=].valueQuantity.unit = "decimal"
 
 Instance: ROS1-Fusion-var
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for ROS1 Fusion but as typically reported in PDF, without necessarily declaring a particular fusion partner"
 //* id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"

@@ -20,8 +20,8 @@ Description:    "Properties common to genomic implications expressed as computab
     genotype 0..* and
     haplotype 0..* and 
     biomarker 0..*
-* derivedFrom[variant] only Reference(Variant)
-* derivedFrom[variant] ^short = "Variant the implication is derived from"
+* derivedFrom[variant] only Reference(DNAVariant)
+* derivedFrom[variant] ^short = "DNA Variant the implication is derived from"
 * derivedFrom[genotype] only Reference(Genotype)
 * derivedFrom[genotype] ^short = "Genotype the implication is derived from"
 * derivedFrom[haplotype] only Reference(Haplotype)
@@ -81,6 +81,9 @@ Description:    "Observation stating a diagnostic annotation (e.g. disease risk)
 * ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
 * code = TbdCodesCS#diagnostic-implication
 * code ^short = "diagnostic-implication"
+* derivedFrom contains rna-variant 0..*
+* derivedFrom[rna-variant] only Reference(RNAVariant)
+* derivedFrom[rna-variant] ^short = "RNA Variant the implication is derived from"
 // * component ^slicing.discriminator.type = #value
 // * component ^slicing.discriminator.path = "code"
 // * component ^slicing.rules = #open
@@ -115,6 +118,9 @@ Description:    "Observation stating a therapeutic annotation (e.g. drug suscept
 * . ^short = "Therapeutic Implication"
 * ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
 * code = TbdCodesCS#therapeutic-implication
+* derivedFrom contains rna-variant 0..*
+* derivedFrom[rna-variant] only Reference(RNAVariant)
+* derivedFrom[rna-variant] ^short = "RNA Variant the implication is derived from"
 * code ^short = "therapeutic-implication"
 // * component ^slicing.discriminator.type = #value
 // * component ^slicing.discriminator.path = "code"
@@ -201,8 +207,9 @@ Profile:        MolecularConsequence
 Parent:         GenomicImplication
 Id:             molecular-consequence
 Title:          "Molecular Consequence"
-Description:    "Profile for communicating the calculated or observed effect of a DNA variant, generally on its downstream transcript and, if applicable, ensuing protein sequence. Molecular consequences may also apply to DNA, such as intergenic regions where there are no transcripts (e.g. 'regulatory_region_variant'). Component 'feature-consequence' categorizes the structural implications of a variant (e.g. the variant disrupts a regulatory region, the variant is an inframe insertion), whereas component 'functional-effect' categorizes how the variant affects overall function (e.g. is predicted to result in loss of gene function)."
+Description:    "Profile for communicating the calculated or predicted effect of a DNA variant, generally on its downstream transcript and, if applicable, ensuing protein sequence. Molecular consequences may also apply to DNA, such as intergenic regions where there are no transcripts (e.g. 'regulatory_region_variant'). Component 'feature-consequence' categorizes the structural implications of a variant (e.g. the variant disrupts a regulatory region, the variant is an inframe insertion), whereas component 'functional-effect' categorizes how the variant affects overall function (e.g. is predicted to result in loss of gene function). An assayed (observed) RNA change, such as a transcript fusion found by RNA sequencing, is reported with the RNA Variant profile rather than as a molecular consequence."
 * . ^short = "Molecular Consequence"
+* derivedFrom ^comment = "A molecular consequence is inferred from a DNA variant, so it is not derived from an RNA Variant. An assayed (observed) RNA change is reported with the RNA Variant profile, not as a molecular consequence."
 * ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
 * code = TbdCodesCS#molecular-consequence
 * code ^short = "molecular-consequence"
@@ -291,6 +298,9 @@ Description:    "Profile for communicating miscellaneous genomic annotations tha
 * ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
 * code = TbdCodesCS#genomic-annotation
 * code ^short = "genomic-annotation"
+* derivedFrom contains rna-variant 0..*
+* derivedFrom[rna-variant] only Reference(RNAVariant)
+* derivedFrom[rna-variant] ^short = "RNA Variant the implication is derived from"
 // * component ^slicing.discriminator.type = #pattern
 // * component ^slicing.discriminator.path = "value"
 // * component ^slicing.rules = #open

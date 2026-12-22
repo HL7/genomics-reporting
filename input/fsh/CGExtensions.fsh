@@ -59,6 +59,14 @@ Description: "Use to group and order repeat expansion motifs."
 * ^context[=].expression = "Observation.component"
 * value[x] only positiveInt
 
+Extension:   OrdinalPosition
+Id:          ordinal-position
+Title:       "Ordinal Position"
+Description: "Use to give the 5′-to-3′ order of a fusion partner in a transcript fusion. The most 5′ partner is 0."
+* ^context[+].type = #element
+* ^context[=].expression = "Observation.component"
+* value[x] only unsignedInt
+
 Extension:   KnowledgebaseAncestryGroup
 Id:          knowledgebase-ancestry-group
 Title:       "Knowledgebase Ancestry Group"

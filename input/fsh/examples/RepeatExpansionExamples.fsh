@@ -1,5 +1,5 @@
 Instance: RepeatExpansion
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Repeat Expansion Variant"
 Usage: #example
 * status = #final
@@ -39,7 +39,7 @@ Usage: #example
 
 
 Instance: MultipleRepeatExpansions
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Repeat Expansion Variant with multiple motifs"
 Usage: #example
 * status = #final

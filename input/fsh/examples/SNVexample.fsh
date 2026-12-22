@@ -1,5 +1,5 @@
 Instance: SNVexample
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example Variant"
 Usage: #example
 * status = #final

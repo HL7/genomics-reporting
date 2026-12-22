@@ -80,7 +80,7 @@ Usage: #inline
 * component[biomarker-category].valueCodeableConcept.coding = MolecularBiomarkerOntologyCS#molgen "molecular sequence adjacent category"
 
 Instance: Inline-Instance-for-oncology-diagnostic-5
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

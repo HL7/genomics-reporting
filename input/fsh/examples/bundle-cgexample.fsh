@@ -63,7 +63,7 @@ Usage: #inline
 * conclusionCode[+] = $SCT#10828004 "Positive"
 
 Instance: discrete-variant
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -142,7 +142,7 @@ Usage: #inline
 * component[=].valueCodeableConcept.coding = $MONDO#MONDO:0012624 "acyl-CoA dehydrogenase 9 deficiency"
 
 Instance: complex-variant
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -179,7 +179,7 @@ Usage: #inline
 * component[=].valueCodeableConcept.coding = $SCT#293498008 "Debrisoquine adverse reaction (disorder)"
 
 Instance: complex-component-D
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -203,7 +203,7 @@ Usage: #inline
 * component[=].valueCodeableConcept.coding = $LNC#LA6690-7 "Substitution"
 
 Instance: complex-component-E
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

@@ -49,13 +49,13 @@ Description:    "Properties common to genetic findings whose results are express
 * component[chromosome-identifier].value[x] ^short = "Chromosome 1 | Chromosome 2 | ... | Chromosome 22 | Chromosome X | Chromosome Y"
 * component[chromosome-identifier].value[x] from http://loinc.org/vs/LL2938-0 (required)
 
-Profile:        Variant
+Profile:        DNAVariant
 Parent:         GenomicFinding
 Id:             variant
-Title:          "Variant"
-Description:    "Details about a set of changes in the tested sample compared to a reference sequence."
+Title:          "DNA Variant"
+Description:    "Details about an assayed DNA variant: a set of changes in the tested sample compared to a reference sequence. Assayed RNA variants are reported with the RNA Variant profile."
 * ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
-* . ^short = "Variant"
+* . ^short = "DNA Variant"
 * code = $LNC#69548-6
 * code ^short = "69548-6"
 * method from http://loinc.org/vs/LL4048-6 (extensible)
@@ -323,6 +323,94 @@ In general, it can be difficult to estimate a copy number from measurements take
 * component[repeat-number].extension[RepeatMotifOrder] ^requirements = "The value must be a natural number starting from 1 and increasing sequentially"
 * component[repeat-number].extension[RepeatMotifOrder] ^comment = "If there are multiple repeat expansion pairs, this must be used both to indicate the sequence position of a given repeat-motif and repeat-number pair and to group the related components together. Components with the same extension value describe the same motif."
 
+Profile:        RNAVariant
+Parent:         GenomicFinding
+Id:             rna-variant
+Title:          "RNA Variant"
+Description:    "Details about an assayed RNA variant, such as a transcript fusion, an abnormal splicing isoform, or an aberrant transcript isoform."
+* ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
+* . ^short = "RNA Variant"
+* identifier ^comment = "Can be used to store the accession number in a variant database such as ClinVar, given for cross-reference."
+* code = TbdCodesCS#rna-variant-assessment
+* code ^short = "rna-variant-assessment"
+* method from RNAVariantMethodVS (extensible)
+* method ^short = "RT-PCR | Targeted Transcriptome Sequencing | Whole Transcriptome Sequencing | ..."
+* valueCodeableConcept from http://loinc.org/vs/LL1971-2 (required)
+* valueCodeableConcept ^short = "Indeterminate | No call | Present | Absent."
+* valueCodeableConcept ^definition = "The presence or absence of the RNA variant described in the components. If not searching for specific variations and merely reporting what's found, the profile's value should be set to 'Present'."
+* extension[body-structure] 0..0
+* component[cytogenetic-location] 0..0
+* component[reference-sequence-assembly] 0..0
+* component[chromosome-identifier] 0..0
+* derivedFrom ^comment = "Can be used to reference (1) an artifact from which the current observation is inferred (e.g. when deriving an observation from a more detailed Molecular Sequence); (2) the (etiologic) DNA variant. In the RNA Variant profile, derivedFrom referencing a DNA Variant asserts that the RNA finding is the observed consequence of that DNA variant (the etiologic link), not that its value was computed from it. For multi-segment fusions, reference the first Molecular Sequence segment and follow MolecularSequence.pointer for the rest."
+
+* component[gene-studied] ^comment = "In this profile, gene-studied with ordinal-position identifies a fusion partner (ordinal-position 0 = most 5′)."
+* component[gene-studied].extension contains OrdinalPosition named ordinal-position 0..1
+
+* component contains
+    rna-hgvs 0..1 MS and
+    rna-coding-change-type 0..* and
+    variation-code 0..* and
+    reading-frame-preserved 0..1 and
+    fusion-exon-boundary 0..* and
+    fusion-inserted-sequence-at-junction 0..1
+
+* component[rna-hgvs].code = TbdCodesCS#rna-hgvs
+* component[rna-hgvs].code ^short = "rna-hgvs"
+* component[rna-hgvs] ^short = "RNA change (r.HGVS)"
+* component[rna-hgvs] ^definition = "Description of the RNA change using a valid HGVS-formatted 'r.' string."
+* component[rna-hgvs] ^comment = "The component is optional because there are no r.HGVS expressions for some RNA variants (e.g. 'EGFR::BRAF'). But the intent is that this component is always populated when the variant does have an r.HGVS representation."
+* component[rna-hgvs].value[x] only CodeableConcept
+* component[rna-hgvs].value[x] 1..1
+* component[rna-hgvs].value[x] from HGVSVS (required)
+* component[rna-hgvs].value[x] ^short = "A valid HGVS-formatted 'r.' string, e.g. NM_005228.5:r.89_889del."
+
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type
+* component[rna-coding-change-type].code ^short = "rna-coding-change-type"
+* component[rna-coding-change-type] ^short = "RNA Change Type"
+* component[rna-coding-change-type] ^definition = "Sequence Ontology or NCIt terms that capture the type of RNA variant."
+* component[rna-coding-change-type].value[x] only CodeableConcept
+* component[rna-coding-change-type].value[x] 1..1
+* component[rna-coding-change-type].value[x] from RNAChangeTypeVS (extensible)
+* component[rna-coding-change-type].value[x] ^short = "transcript_fusion | exon_loss_variant | transcript_variant | ..."
+
+* component[variation-code].code = $LNC#81252-9
+* component[variation-code].code ^short = "81252-9"
+* component[variation-code] ^short = "Variation Code"
+* component[variation-code] ^definition = "A name or code for the RNA variant, such as a common name (e.g. 'EGFRvIII'), a code from a terminology such as NCIt, or a draft VICC / ClinGen fusion string."
+* component[variation-code] ^comment = "We recommend including draft VICC / ClinGen fusion syntax (https://fusions.cancervariants.org/en/latest/) as a variation-code. Because the VICC guidelines are draft, this IG does not formally declare a VICC / ClinGen code system; the VICC string is sent as text."
+* component[variation-code].value[x] only CodeableConcept
+* component[variation-code].value[x] ^binding.strength = #example
+* component[variation-code].value[x] ^binding.description = "Multiple bindings acceptable"
+* component[variation-code].value[x] 1..1
+* component[variation-code].value[x] ^short = "e.g. text 'EGFR::RAD51 e24::e4', or NCIt C131179 'MET Exon 14 Skipping Mutation'"
+
+* component[reading-frame-preserved].code = $NCIT#C189446 "Predicted In-Frame Indicator"
+* component[reading-frame-preserved].code ^short = "C189446"
+* component[reading-frame-preserved] ^short = "Reading Frame Preserved"
+* component[reading-frame-preserved] ^definition = "Whether the RNA variant preserves the translational reading frame."
+* component[reading-frame-preserved] ^comment = "When rna-coding-change-type already includes an SO in-frame or frameshift term, reading-frame-preserved duplicates it. The component is most useful for fusions and exon skipping, where the SO terms (transcript_fusion, exon_loss_variant) say nothing about frame."
+* component[reading-frame-preserved].value[x] only boolean
+* component[reading-frame-preserved].value[x] 1..1
+
+* component[fusion-exon-boundary].code = $NCIT#C185255 "Exon of Interest Number"
+* component[fusion-exon-boundary].code ^short = "C185255"
+* component[fusion-exon-boundary] ^short = "Fusion Exon Boundary"
+* component[fusion-exon-boundary] ^definition = "The number of the exon at a fusion partner's junction boundary."
+* component[fusion-exon-boundary] ^comment = "An exon number only means something on a specific transcript. Exon-boundary is relative to transcripts in r.HGVS. Use ordinal-position to say which fusion partner the exon belongs to (0 = most 5′)."
+* component[fusion-exon-boundary].value[x] only integer
+* component[fusion-exon-boundary].value[x] 1..1
+* component[fusion-exon-boundary].extension contains OrdinalPosition named ordinal-position 0..1
+
+* component[fusion-inserted-sequence-at-junction].code = TbdCodesCS#fusion-inserted-sequence-at-junction
+* component[fusion-inserted-sequence-at-junction].code ^short = "fusion-inserted-sequence-at-junction"
+* component[fusion-inserted-sequence-at-junction] ^short = "Fusion Inserted Sequence at Junction"
+* component[fusion-inserted-sequence-at-junction] ^definition = "Nucleotides inserted between the fusion partners at the junction of a transcript fusion."
+* component[fusion-inserted-sequence-at-junction] ^comment = "Use uppercase single-letter DNA (A, C, G, T) without ambiguity codes. This aligns with VICC/ClinGen syntax, but differs from the lower case single-letter RNA nucleotides (a, c, g, u) found in r.HGVS."
+* component[fusion-inserted-sequence-at-junction].value[x] only string
+* component[fusion-inserted-sequence-at-junction].value[x] 1..1
+* component[fusion-inserted-sequence-at-junction].value[x] ^short = "e.g. AGGCTCCCTTGG"
+
 Profile:        Haplotype
 Parent:         GenomicFinding
 Id:             haplotype
@@ -349,7 +437,7 @@ Description:    "Assertion of a particular haplotype on the basis of one or more
     and molecular-sequence 0..*
 * derivedFrom[haplotype] only Reference(Haplotype)
 * derivedFrom[haplotype] ^short = "Haplotype this haplotype is derived from"
-* derivedFrom[variant] only Reference(Variant)
+* derivedFrom[variant] only Reference(DNAVariant)
 * derivedFrom[variant] ^short = "Variant this haplotype is derived from"
 * derivedFrom[molecular-sequence] only Reference(MolecularSequence)
 * derivedFrom[molecular-sequence] ^short = "MolecularSequence this haplotype is derived from"
@@ -378,7 +466,7 @@ Description:    "Assertion of a particular genotype on the basis of one or more 
     and molecular-sequence 0..*
 * derivedFrom[haplotype] only Reference(Haplotype)
 * derivedFrom[haplotype] ^short = "Haplotype this genotype is derived from"
-* derivedFrom[variant] only Reference(Variant)
+* derivedFrom[variant] only Reference(DNAVariant)
 * derivedFrom[variant] ^short = "Variant this genotype is derived from"
 * derivedFrom[molecular-sequence] only Reference(MolecularSequence)
 * derivedFrom[molecular-sequence] ^short = "MolecularSequence this genotype is derived from"
@@ -397,10 +485,13 @@ Description:    "This profile is used to represent laboratory measurements of hu
 * derivedFrom ^slicing.description = "Slice based on the reference profile pattern"
 * derivedFrom 0..*
 * derivedFrom contains variant 0..* and
+    rna-variant 0..* and
     genotype 0..* and
     haplotype 0..*
-* derivedFrom[variant] only Reference(Variant)
-* derivedFrom[variant] ^short = "Variant the biomarker is derived from"
+* derivedFrom[variant] only Reference(DNAVariant)
+* derivedFrom[variant] ^short = "DNA Variant the biomarker is derived from"
+* derivedFrom[rna-variant] only Reference(RNAVariant)
+* derivedFrom[rna-variant] ^short = "RNA Variant the biomarker is derived from"
 * derivedFrom[genotype] only Reference(Genotype)
 * derivedFrom[genotype] ^short = "Genotype the biomarker is derived from"
 * derivedFrom[haplotype] only Reference(Haplotype)

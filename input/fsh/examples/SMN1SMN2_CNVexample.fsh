@@ -2,7 +2,7 @@
 //examples are based on consultation with a New Born Sequencing lab director and the following https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7846873/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7713720/ https://pubmed.ncbi.nlm.nih.gov/29614695/ https://pubmed.ncbi.nlm.nih.gov/39051410/ 
 //Workflow is population based screening for SMN which is a PCR test for SMN1 homozygous deletion then SMN2 to help in determining how soon to treat
 Instance: obs1-interact-smn1-smn2
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "SMN1 CNV companion for SMN1/SMN2 CNV example"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"
@@ -28,7 +28,7 @@ Description: "SMN1 CNV companion for SMN1/SMN2 CNV example"
 
 
 Instance: obs2-interact-smn1-smn2
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "SMN2 CNV companion for SMN1/SMN2 CNV example"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"

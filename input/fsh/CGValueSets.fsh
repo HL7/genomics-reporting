@@ -20,6 +20,119 @@ Description:    "DNA Change Type of a variant."
 * ^experimental = false
 * include codes from system $SEQONT where concept is-a #SO:0002072
 
+ValueSet:       RNAChangeTypeVS
+Id:             rna-change-type-vs
+Title:          "RNA Change Type"
+Description:    """
+The type of an assayed RNA variant, drawn from the Sequence Ontology (SO). The value set is defined by these rules:
+
+* **Include** transcript_variant (SO:0001576) and all its subtypes (is-a).
+* **Include** transcript_fusion (SO:0001886).
+* **Exclude** these terms and all their subtypes (is-a): intron_variant (SO:0001627), splice_region_variant (SO:0001630), incomplete_transcript_splice_region_variant (SO:0002079) and non_coding_transcript_variant (SO:0001619).
+* **Exclude** these terms: extended_intronic_splice_region_variant (SO:0001995), splice_polypyrimidine_tract_variant (SO:0002169), intragenic_variant (SO:0002011), incomplete_transcript_intronic_variant (SO:0002078) and pyrrolysine_loss (SO:0002010).
+
+The excluded terms describe intronic or splice-region DNA positions, positions outside any transcript, non-coding RNA, or (pyrrolysine) a change that doesn't occur in humans, so they don't describe an assayed change in a processed mRNA.
+
+Because terminology servers don't currently support SO, the codes are listed explicitly below: the full result of these rules applied to SO release 2026-08-07, 80 codes.
+"""
+* ^experimental = false
+* $SEQONT|2026-08-07#SO:0001576 "transcript_variant"
+* $SEQONT|2026-08-07#SO:0001621 "NMD_transcript_variant"
+* $SEQONT|2026-08-07#SO:0001968 "coding_transcript_variant"
+* $SEQONT|2026-08-07#SO:0001622 "UTR_variant"
+* $SEQONT|2026-08-07#SO:0001624 "3_prime_UTR_variant"
+* $SEQONT|2026-08-07#SO:0002016 "3_prime_UTR_elongation"
+* $SEQONT|2026-08-07#SO:0002089 "3_prime_UTR_exon_variant"
+* $SEQONT|2026-08-07#SO:0002015 "3_prime_UTR_truncation"
+* $SEQONT|2026-08-07#SO:0001623 "5_prime_UTR_variant"
+* $SEQONT|2026-08-07#SO:0002014 "5_prime_UTR_elongation"
+* $SEQONT|2026-08-07#SO:0002092 "5_prime_UTR_exon_variant"
+* $SEQONT|2026-08-07#SO:0001983 "5_prime_UTR_premature_start_codon_variant"
+* $SEQONT|2026-08-07#SO:0001988 "5_prime_UTR_premature_start_codon_gain_variant"
+* $SEQONT|2026-08-07#SO:0001989 "5_prime_UTR_premature_start_codon_loss_variant"
+* $SEQONT|2026-08-07#SO:0001990 "five_prime_UTR_premature_start_codon_location_variant"
+* $SEQONT|2026-08-07#SO:0002013 "5_prime_UTR_truncation"
+* $SEQONT|2026-08-07#SO:0002385 "5_prime_UTR_uORF_variant"
+* $SEQONT|2026-08-07#SO:0002387 "5_prime_UTR_uORF_frameshift_variant"
+* $SEQONT|2026-08-07#SO:0002386 "5_prime_UTR_uORF_stop_codon_variant"
+* $SEQONT|2026-08-07#SO:0002388 "5_prime_UTR_uORF_stop_codon_gain_variant"
+* $SEQONT|2026-08-07#SO:0002389 "5_prime_UTR_uORF_stop_codon_loss_variant"
+* $SEQONT|2026-08-07#SO:0001580 "coding_sequence_variant"
+* $SEQONT|2026-08-07#SO:0001582 "initiator_codon_variant"
+* $SEQONT|2026-08-07#SO:0002012 "start_lost"
+* $SEQONT|2026-08-07#SO:0002019 "start_retained_variant"
+* $SEQONT|2026-08-07#SO:0001818 "protein_altering_variant"
+* $SEQONT|2026-08-07#SO:0001589 "frameshift_variant"
+* $SEQONT|2026-08-07#SO:0001591 "frame_restoring_variant"
+* $SEQONT|2026-08-07#SO:0001909 "frameshift_elongation"
+* $SEQONT|2026-08-07#SO:0001910 "frameshift_truncation"
+* $SEQONT|2026-08-07#SO:0002324 "frameshift_variant_NMD_escaping"
+* $SEQONT|2026-08-07#SO:0002323 "frameshift_variant_NMD_triggering"
+* $SEQONT|2026-08-07#SO:0001592 "minus_1_frameshift_variant"
+* $SEQONT|2026-08-07#SO:0001593 "minus_2_frameshift_variant"
+* $SEQONT|2026-08-07#SO:0001594 "plus_1_frameshift_variant"
+* $SEQONT|2026-08-07#SO:0001595 "plus_2_frameshift_variant"
+* $SEQONT|2026-08-07#SO:0001650 "inframe_variant"
+* $SEQONT|2026-08-07#SO:0001626 "incomplete_terminal_codon_variant"
+* $SEQONT|2026-08-07#SO:0001820 "inframe_indel"
+* $SEQONT|2026-08-07#SO:0001822 "inframe_deletion"
+* $SEQONT|2026-08-07#SO:0001825 "conservative_inframe_deletion"
+* $SEQONT|2026-08-07#SO:0001826 "disruptive_inframe_deletion"
+* $SEQONT|2026-08-07#SO:0001821 "inframe_insertion"
+* $SEQONT|2026-08-07#SO:0001823 "conservative_inframe_insertion"
+* $SEQONT|2026-08-07#SO:0001824 "disruptive_inframe_insertion"
+* $SEQONT|2026-08-07#SO:0001992 "nonsynonymous_variant"
+* $SEQONT|2026-08-07#SO:0001583 "missense_variant"
+* $SEQONT|2026-08-07#SO:0001585 "conservative_missense_variant"
+* $SEQONT|2026-08-07#SO:0001586 "non_conservative_missense_variant"
+* $SEQONT|2026-08-07#SO:0002008 "rare_amino_acid_variant"
+* $SEQONT|2026-08-07#SO:0002398 "selenocysteine_gain"
+* $SEQONT|2026-08-07#SO:0002009 "selenocysteine_loss"
+* $SEQONT|2026-08-07#SO:0002214 "redundant_inserted_stop_gained"
+* $SEQONT|2026-08-07#SO:0001587 "stop_gained"
+* $SEQONT|2026-08-07#SO:0002322 "stop_gained_NMD_escaping"
+* $SEQONT|2026-08-07#SO:0002321 "stop_gained_NMD_triggering"
+* $SEQONT|2026-08-07#SO:0001578 "stop_lost"
+* $SEQONT|2026-08-07#SO:0001819 "synonymous_variant"
+* $SEQONT|2026-08-07#SO:0001567 "stop_retained_variant"
+* $SEQONT|2026-08-07#SO:0001590 "terminator_codon_variant"
+* $SEQONT|2026-08-07#SO:0001577 "complex_transcript_variant"
+* $SEQONT|2026-08-07#SO:0001791 "exon_variant"
+* $SEQONT|2026-08-07#SO:0002075 "incomplete_transcript_variant"
+* $SEQONT|2026-08-07#SO:0002076 "incomplete_transcript_3UTR_variant"
+* $SEQONT|2026-08-07#SO:0002077 "incomplete_transcript_5UTR_variant"
+* $SEQONT|2026-08-07#SO:0002081 "incomplete_transcript_CDS"
+* $SEQONT|2026-08-07#SO:0002080 "incomplete_transcript_exonic_variant"
+* $SEQONT|2026-08-07#SO:0002244 "partially_duplicated_transcript"
+* $SEQONT|2026-08-07#SO:0002245 "five_prime_duplicated_transcript"
+* $SEQONT|2026-08-07#SO:0002246 "three_prime_duplicated_transcript"
+* $SEQONT|2026-08-07#SO:0001568 "splicing_variant"
+* $SEQONT|2026-08-07#SO:0001569 "cryptic_splice_site_variant"
+* $SEQONT|2026-08-07#SO:0001570 "cryptic_splice_acceptor"
+* $SEQONT|2026-08-07#SO:0001571 "cryptic_splice_donor"
+* $SEQONT|2026-08-07#SO:0001572 "exon_loss_variant"
+* $SEQONT|2026-08-07#SO:0001573 "intron_gain_variant"
+* $SEQONT|2026-08-07#SO:0002390 "pseudoexon_variant"
+* $SEQONT|2026-08-07#SO:0001596 "transcript_secondary_structure_variant"
+* $SEQONT|2026-08-07#SO:0001597 "compensatory_transcript_secondary_structure_variant"
+* $SEQONT|2026-08-07#SO:0001886 "transcript_fusion"
+
+ValueSet:       RNAVariantMethodVS
+Id:             rna-variant-method-vs
+Title:          "RNA Variant Method"
+Description:    "Methods used to detect an assayed RNA variant."
+* ^experimental = false
+* $NCIT#C18136 "Reverse Transcriptase-Polymerase Chain Reaction"
+* $NCIT#C28408 "Quantitative Reverse Transcriptase PCR"
+* $NCIT#C158252 "Targeted Transcriptome Sequencing"
+* $NCIT#C101293 "Next Generation Sequencing"
+* $NCIT#C223895 "Long Read Sequencing"
+* $NCIT#C192768 "RNA Sequence Analysis"
+* $NCIT#C124261 "Whole Transcriptome Sequencing"
+* $NCIT#C129432 "mRNA Sequencing"
+* $NCIT#C184809 "Fusion Transcript Sequencing"
+* $NCIT#C17637 "Capillary Electrophoresis"
+
 ValueSet:       TBDCodesVS
 Id:             tbd-codes-vs
 Title:          "To Be Determined Value Set"
@@ -30,7 +143,7 @@ Description:    "Value Set for codes yet to be defined in LOINC"
 ValueSet:       MolecularConsequenceVS
 Id:             molecular-consequence-vs
 Title:          "Molecular Consequence Value Set"
-Description:    "The calculated or observed effect of a variant on its downstream transcript and, if applicable, ensuing protein sequence."
+Description:    "The calculated or predicted effect of a DNA variant on its downstream transcript and, if applicable, ensuing protein sequence."
 * ^experimental = false
 * include codes from system $SEQONT where concept is-a #SO:0001537
 

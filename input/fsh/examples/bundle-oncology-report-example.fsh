@@ -79,7 +79,7 @@ Usage: #inline
 * name = "CEGAT"
 
 Instance: Inline-Instance-for-oncology-report-example-10
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -114,7 +114,7 @@ Usage: #inline
 * component[=].valueQuantity = 112 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-11
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -149,7 +149,7 @@ Usage: #inline
 * component[=].valueQuantity = 148 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-12
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -184,7 +184,7 @@ Usage: #inline
 * component[=].valueQuantity = 93 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-13
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -220,7 +220,7 @@ Usage: #inline
 * component[=].valueQuantity = 60 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-14
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -256,7 +256,7 @@ Usage: #inline
 * component[=].valueQuantity = 53 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-15
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -331,7 +331,7 @@ Usage: #inline
 * collection.bodySite = $ICD10CM#C16.0
 
 Instance: Inline-Instance-for-oncology-report-example-4
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -366,7 +366,7 @@ Usage: #inline
 * component[=].valueQuantity = 64 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-5
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -402,7 +402,7 @@ Usage: #inline
 * component[=].valueQuantity = 145 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-6
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -437,7 +437,7 @@ Usage: #inline
 * component[=].valueQuantity = 57 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-7
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -473,7 +473,7 @@ Usage: #inline
 * component[=].valueQuantity = 117 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-8
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -509,7 +509,7 @@ Usage: #inline
 * component[=].valueQuantity = 68 '1' "reads per base pair"
 
 Instance: Inline-Instance-for-oncology-report-example-9
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

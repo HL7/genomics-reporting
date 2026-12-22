@@ -25,7 +25,7 @@ Description: "Example for Patient. Supports references to subject for multiple g
 * communication.language.text = "English"
 
 Instance: VariantExample
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for Variant NM_004448.4(ERBB2):c.2264_2278del"
 * id = "VariantExample"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -170,7 +170,7 @@ Description: "Example for Service Request"
 * specimen = Reference(GenomicSpecimenExample01)
 
 Instance: VariantExample1
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for Variant given by HGVS"
 * id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -189,7 +189,7 @@ Description: "Example for Variant given by HGVS"
 * component[genomic-source-class].valueCodeableConcept = $LNC#LA6684-0 "Somatic"
 
 Instance: VariantExample2
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for genomic Variant given by VCF columns"
 * id = "VariantExample2"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -323,7 +323,7 @@ Description: "Example for sequence phase relation."
 * valueCodeableConcept = SequencePhaseRelationshipCS#Cis "Cis"
 
 Instance: Pgx-var-1011
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1011"
 * id = "Pgx-var-1011"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -352,7 +352,7 @@ Description: "Example variant 1011"
 * component[variant-confidence-status].valueCodeableConcept = VariantConfidenceStatusCS#high
 
 Instance: Pgx-var-1012
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1012"
 * id = "Pgx-var-1012"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -380,7 +380,7 @@ Description: "Example variant 1012"
 * component[variant-confidence-status].valueCodeableConcept = VariantConfidenceStatusCS#high
 
 Instance: Pgx-var-1013
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1013"
 * id = "Pgx-var-1013"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -409,7 +409,7 @@ Description: "Example variant 1013"
 
 
 Instance: Pgx-var-1014
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1014"
 * id = "Pgx-var-1014"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -437,7 +437,7 @@ Description: "Example variant 1014"
 * component[variant-confidence-status].valueCodeableConcept = VariantConfidenceStatusCS#high
 
 Instance: Pgx-var-1015
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1015"
 * id = "Pgx-var-1015"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -459,7 +459,7 @@ Description: "Example variant 1015"
 * component[variant-confidence-status].valueCodeableConcept = VariantConfidenceStatusCS#high
 
 Instance: Pgx-var-1016
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1016"
 * id = "Pgx-var-1016"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -487,7 +487,7 @@ Description: "Example variant 1016"
 * component[variant-confidence-status].valueCodeableConcept = VariantConfidenceStatusCS#high
 
 Instance: Pgx-var-1017
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1017"
 * id = "Pgx-var-1017"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -515,7 +515,7 @@ Description: "Example variant 1017"
 * component[variant-confidence-status].valueCodeableConcept = VariantConfidenceStatusCS#high
 
 Instance: Pgx-var-1018
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1018"
 * id = "Pgx-var-1018"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -543,7 +543,7 @@ Description: "Example variant 1018"
 * component[variant-confidence-status].valueCodeableConcept = VariantConfidenceStatusCS#high
 
 Instance: Pgx-var-1019
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1019"
 * id = "Pgx-var-1019"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -569,7 +569,7 @@ This variant was confirmed with SANGER sequencing
 """
 
 Instance: Pgx-var-1020
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1020"
 * id = "Pgx-var-1020"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -601,7 +601,7 @@ This variant was confirmed with SANGER sequencing
 """
 
 Instance: Pgx-var-1021
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example variant 1021"
 * id = "Pgx-var-1021"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1038,7 +1038,7 @@ Description: "Example Plan Definition from eMERGE"
 
 
 Instance: ExampleGermlineCNV
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for germline CNV"
 * id = "ExampleGermlineCNV"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1064,7 +1064,7 @@ Description: "Example for germline CNV"
 * component[variant-inheritance-basis].valueCodeableConcept = $LNC#LA26426-9 "Directly measured"
 
 Instance: ExampleSomaticCNV
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for somatic CNV"
 * id = "ExampleSomaticCNV"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1088,7 +1088,7 @@ Description: "Example for somatic CNV"
 * component[inner-start-end].valueRange.high.value = 42533891
 
 Instance: ExampleGermlineDEL
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for germline DEL"
 * id = "ExampleGermlineDEL"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1110,7 +1110,7 @@ Description: "Example for germline DEL"
 * component[inner-start-end].valueRange.high.value = 756329
 
 Instance: ExampleSomaticDEL
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for somatic DEL"
 * id = "ExampleSomaticDEL"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1134,7 +1134,7 @@ Description: "Example for somatic DEL"
 * component[inner-start-end].valueRange.high.value = 16383337
 
 Instance: ExampleGermlineINV
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for germline INV"
 * id = "ExampleGermlineINV"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1157,7 +1157,7 @@ Description: "Example for germline INV"
 
 
 Instance: ExampleSomaticINV
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for somatic INV"
 * id = "ExampleSomaticINV"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1253,7 +1253,7 @@ Description: "Polygenic Risk Score example"
 //* prediction[1].whenRange.high.code = a
 
 Instance: Variant-Somatic-Clinical-Trial
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Example for Somatic Variant and Clinical Trial"
 * id = "Variant-Somatic-Clinical-Trial"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1422,7 +1422,7 @@ Description: "Example of a Genotype using Pharmvar Haplotypes"
 * derivedFrom[+] = Reference(HaplotypeExamplePharmVar02)
 
 Instance: ISCN-NormalExample
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Normal example for karyotype Variant expressed in ISCN"
 * id = "ISCN-NormalExample"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
@@ -1437,7 +1437,7 @@ Description: "Normal example for karyotype Variant expressed in ISCN"
 * component[=].valueCodeableConcept.coding = $ISCN#46,XX
 
 Instance: ISCN-CMLExample
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Basic example for karyotype Variant expressed in ISCN"
 * id = "ISCN-CMLExample"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"

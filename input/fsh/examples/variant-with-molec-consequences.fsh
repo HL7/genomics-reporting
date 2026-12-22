@@ -1,5 +1,5 @@
 Instance: variant-with-molec-consequences
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Description: "Variant with molecular consequences"
 Usage: #example
 * status = #final

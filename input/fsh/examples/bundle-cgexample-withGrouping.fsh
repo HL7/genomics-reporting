@@ -84,7 +84,7 @@ Usage: #inline
 * component[=].valueCodeableConcept.coding = $MONDO#MONDO:0012624 "acyl-CoA dehydrogenase 9 deficiency"
 
 Instance: complex-variant-1a
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -236,7 +236,7 @@ Usage: #inline
 * reasonReference = Reference(metab-1a)
 
 Instance: complex-component-D-1a
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -260,7 +260,7 @@ Usage: #inline
 * component[=].valueCodeableConcept.coding = $LNC#LA6690-7 "Substitution"
 
 Instance: complex-component-E-1a
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -280,7 +280,7 @@ Usage: #inline
 * component[=].valueCodeableConcept.coding = $HGVS#NM_000106.5:c.1457G>C
 
 Instance: discrete-variant-1a
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
