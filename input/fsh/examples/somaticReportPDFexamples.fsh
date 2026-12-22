@@ -31,7 +31,6 @@
 //* entry[+].resource = STAG2-insertion-molc
 //* entry[+].resource = ATR-insertion-molc
 //* entry[+].resource = EGFR-L858R-molc
-//* entry[+].resource = ROS1-Fusion
 //* entry[+].resource = somaticStudy
 //* entry[+].resource = TMBExample
 //* entry[+].resource = MSIExample
@@ -280,37 +279,21 @@ Description: "Example for EGFR L858R"
 * component[sample-allelic-frequency][=].valueQuantity.unit = "decimal"
 
 Instance: ROS1-Fusion-var
-InstanceOf: DNAVariant
-Description: "Example for ROS1 Fusion but as typically reported in PDF, without necessarily declaring a particular fusion partner"
-//* id = "VariantExample1"
-* meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
+InstanceOf: RNAVariant
+Description: "Example for ROS1 Fusion, an RNA Variant found by RNA analysis, as typically reported in PDF, without necessarily declaring a particular fusion partner"
+Usage: #example
 * status = #final "Final"
 * category[labCategory] = $OBSCAT#laboratory
-* method = $LNC#LA26398-0 "Sequencing"
+* method = $NCIT#C192768 "RNA Sequence Analysis"
 * subject = Reference(Patient/somaticPatient)
 * effectiveDateTime = "2023-02-01"
 * performer[+] = Reference(pathologistPractitioner)
 * valueCodeableConcept = $LNC#LA9633-4 "Present"
-* component[variation-code].valueCodeableConcept.text = "ROS1 Fusion"
-//* interpretation = $SCT#10828004 "Positive (qualifier value)"
-//* component[representative-protein-hgvs].valueCodeableConcept =
-//* component[representative-transcript-ref-seq].valueCodeableConcept = 
-//* component[allelic-read-depth].valueQuantity = 
-//* component[coding-change-type].valueCodeableConcept = ?fusion?
-//* component[representative-coding-hgvs].valueCodeableConcept = 
 * component[gene-studied].valueCodeableConcept = $HGNCID#HGNC:10261 "ROS1"
-//* component[alt-allele].valueString = 
-//* component[chromosome-identifier].valueCodeableConcept =  
-//* component[exact-start-end][+].valueRange.low.value = 
-//* component[exact-start-end][=].valueRange.high.value = 
-//* component[genomic-ref-seq].valueCodeableConcept = 
-//* component[ref-allele].valueString = ""
-//* component[variation-code].valueCodeableConcept = 
-//* component[genomic-hgvs].valueCodeableConcept = 
+* component[gene-studied].extension[ordinal-position].valueUnsignedInt = 1
+* component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001886 "transcript_fusion"
+* component[variation-code].valueCodeableConcept.text = "ROS1 Fusion"
 * component[genomic-source-class].valueCodeableConcept = $LNC#LA6684-0 "Somatic"
-//* component[sample-allelic-frequency][+].valueQuantity.value = 0.075
-//* component[sample-allelic-frequency][=].valueQuantity.system = "http://unitsofmeasure.org"
-//* component[sample-allelic-frequency][=].valueQuantity.unit = "decimal"
 
 Instance: NOTCH1-significance
 InstanceOf: DiagnosticImplication
@@ -773,22 +756,6 @@ Usage: #example
 * component[+].code = http://loinc.org#48005-3 "Amino acid change (pHGVS)"
 * component[=].valueCodeableConcept = http://varnomen.hgvs.org#NP_005219.2:p.Leu858Arg "NP_005219.2:p.Leu858Arg"
 
-Instance: ROS1-Fusion
-InstanceOf: MolecularConsequence
-Description: "Example Molecular Consequence ROS1 Fusion"
-Usage: #example
-* status = #final
-* subject = Reference(Patient/somaticPatient)
-* effectiveDateTime = "2023-02-01"
-* performer[+] = Reference(pathologistPractitioner)
-* category[labCategory] = $OBSCAT#laboratory
-* category[geCategory] = $DIAGNOSTICSERVICE#GE
-* code = TbdCodesCS#molecular-consequence
-* subject = Reference(CGPatientExample01)
-* derivedFrom = Reference(ROS1-Fusion-var)
-* component[+].code = TbdCodesCS#functional-effect
-* component[=].valueCodeableConcept = http://www.sequenceontology.org#SO:0001886 "transcript_fusion"
-
 Instance: somaticPatient
 InstanceOf: Patient
 Description: "Somatic example Patient"
@@ -858,7 +825,7 @@ Description: "Example for just Tumor RNA Genomic Study Analysis"
 Usage: #example
 * extension[GenomicStudyAnalysisRegions].extension[studied][+].valueReference = Reference(DocumentReference/FullGenome-GRCh38)
 * extension[GenomicStudyAnalysisMethodType].valueCodeableConcept = GenomicStudyMethodTypeCS#rna-analysis "RNA analysis"
-* extension[GenomicStudyAnalysisChangeType][+].valueCodeableConcept = $SEQONT#SO:0001565 "gene_fusion"
+* extension[GenomicStudyAnalysisChangeType][+].valueCodeableConcept = $SEQONT#SO:0001886 "transcript_fusion"
 * extension[GenomicStudyAnalysisChangeType][+].valueCodeableConcept = $SEQONT#SO:0001576 "transcript_variant"
 * extension[GenomicStudyAnalysisSpecimen][+].valueReference = Reference(Specimen/tumorSpecimen)
 * extension[GenomicStudyAnalysisFocus][+].valueReference = Reference(Patient/somaticPatient)
@@ -1126,7 +1093,6 @@ Usage: #example
 * result[+] = Reference(STAG2-insertion-molc)
 * result[+] = Reference(ATR-insertion-molc)
 * result[+] = Reference(EGFR-L858R-molc)
-* result[+] = Reference(ROS1-Fusion)
 * result[+] = Reference(TMBExample)
 * result[+] = Reference(MSIExample)
 * result[+] = Reference(PDL1Example)

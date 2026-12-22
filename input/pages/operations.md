@@ -91,6 +91,8 @@ Cited groups need not be static lists of patients. A group may be constructed dy
 
 #### Simple vs. Structural variant operations {#simple-structural}
 
+The variant operations search and return DNA variants ([DNA Variant](StructureDefinition-variant.html) observations). They do not search [RNA Variant](StructureDefinition-rna-variant.html) observations.
+
 While sources vary in how they differentiate simple vs. structural variants, here we differentiate based on endpoint precision. Simple variant operations (find-subject-variants, find-subject-specific-variants) assume precise endpoints and return variants in a '[VCF-like](sequencing.html#variants-defined-by-multiple-components-vcf-like)' format, with 'exact-start-end' coordinates. Structural variant operations (find-subject-structural-intersecting-variants, find-subject-structural-subsuming-variants) assume imprecise endpoints and return variants per [structural variant reporting guidelines](sequencing.html#representing-structural-variants) with 'outer-start-end' and 'inner-start-end' coordinates.
 
 #### Use of genomic regions {#genes-vs-regions}
@@ -111,7 +113,7 @@ A zero-based coordinate system has an inclusive start and an exclusive end. For 
 
 #### Expectation of normalized variant search {#normalization}
 
-Optionality in the Variant profile allows for different implementations to represent variants in different ways. For instance, the following variant representations are synonymous:
+Optionality in the DNA Variant profile allows for different implementations to represent variants in different ways. For instance, the following variant representations are synonymous:
 
 - component:variation-code: ClinVar ID = 237860
 - component:dna-chg: HGVS = NM_001195798.2:c.12G>A

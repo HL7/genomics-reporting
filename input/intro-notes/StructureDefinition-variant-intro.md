@@ -4,7 +4,7 @@ This profile allows a full description of the variant found using properties fro
 
 ### Other Guidance
   
-See [Variant Reporting](sequencing.html) for details on use.
+See [DNA Variant Reporting](sequencing.html) for details on use.
 
 A variety of annotations (see [variant implications](StructureDefinition-implication.html)) can be applied to identified variants, such as: (1) predicted molecular consequences (e.g. a prediction that a variant leads to loss of gene function); (2) diagnostic implications (e.g. presence of a variant indicates increased risk for breast cancer); (3) therapeutic implications (e.g. presence of a somatic variant is associated with sensitivity to a particular drug or eligibility into a clinical trial).
 

@@ -1,3 +1,12 @@
+### Version = Current build (4.0.0-cibuild)
+- FHIR version: 4.0.1
+
+#### Summary of updates
+
+- New [RNA Variant](StructureDefinition-rna-variant.html) profile for assayed RNA variants, such as transcript fusions, exon skipping and aberrant transcript isoforms. It comes with a new [Ordinal Position](StructureDefinition-ordinal-position.html) extension (the 5′-to-3′ order of fusion partners), the [RNA Change Type](ValueSet-rna-change-type-vs.html) and [RNA Variant Method](ValueSet-rna-variant-method-vs.html) value sets, new temporary codes, and seven new examples. The somatic report's ROS1 fusion example is now an RNA Variant (it was a Variant plus a Molecular Consequence).
+- The Variant profile is renamed [DNA Variant](StructureDefinition-variant.html): new title and computable name (DNAVariant). Its id and canonical URL are unchanged, so existing instances and references are unaffected. The "Variant Reporting" page is renamed [DNA Variant Reporting](sequencing.html).
+- Genomic Report (`result`), Molecular Biomarker (`derivedFrom`), and Diagnostic Implication, Therapeutic Implication and Genomic Annotation (`derivedFrom`) have new `rna-variant` slices, so they can reference RNA Variants. Molecular Consequence is for calculated or predicted consequences of DNA variants and does not reference RNA Variants.
+
 ### Version = STU3
 - FHIR version: 4.0.1
 

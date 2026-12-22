@@ -351,6 +351,7 @@ Description:    "Details about an assayed RNA variant, such as a transcript fusi
     rna-hgvs 0..1 MS and
     rna-coding-change-type 0..* and
     variation-code 0..* and
+    genomic-source-class 0..1 and
     reading-frame-preserved 0..1 and
     fusion-exon-boundary 0..* and
     fusion-inserted-sequence-at-junction 0..1
@@ -387,6 +388,15 @@ Description:    "Details about an assayed RNA variant, such as a transcript fusi
 
 * component[reading-frame-preserved].code = $NCIT#C189446 "Predicted In-Frame Indicator"
 * component[reading-frame-preserved].code ^short = "C189446"
+* component[genomic-source-class].code = $LNC#48002-0
+* component[genomic-source-class].code ^short = "48002-0"
+* component[genomic-source-class] ^short = "Genomic Source Class"
+* component[genomic-source-class] ^definition = "The genomic class of the specimen being analyzed: Germline for inherited genome, somatic for cancer genome, and prenatal for fetal genome."
+* component[genomic-source-class].value[x] only CodeableConcept
+* component[genomic-source-class].value[x] 1..1
+* component[genomic-source-class].value[x] ^short = "Germline | Somatic | Fetal | Likely germline | Likely somatic | Likely fetal | Unknown genomic origin | De novo"
+* component[genomic-source-class].value[x] from http://loinc.org/vs/LL378-1 (extensible)
+
 * component[reading-frame-preserved] ^short = "Reading Frame Preserved"
 * component[reading-frame-preserved] ^definition = "Whether the RNA variant preserves the translational reading frame."
 * component[reading-frame-preserved] ^comment = "When rna-coding-change-type already includes an SO in-frame or frameshift term, reading-frame-preserved duplicates it. The component is most useful for fusions and exon skipping, where the SO terms (transcript_fusion, exon_loss_variant) say nothing about frame."

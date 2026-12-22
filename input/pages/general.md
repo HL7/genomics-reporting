@@ -54,7 +54,8 @@ All genomic observations are derived from a [common abstract profile](StructureD
 
 [Genomic Base](StructureDefinition-genomic-base.html),
 [Genomic Finding (abstract)](StructureDefinition-finding.html),
-[Variant](StructureDefinition-variant.html),
+[DNA Variant](StructureDefinition-variant.html),
+[RNA Variant](StructureDefinition-rna-variant.html),
 [Haplotype](StructureDefinition-haplotype.html),
 [Genotype](StructureDefinition-genotype.html),
 <!--[Grouper](StructureDefinition-grouper.html),-->
@@ -78,7 +79,8 @@ The primary focus of genomic testing is making Genomic Findings. These are the f
 [Genomic Finding](StructureDefinition-finding.html),
 [Genotype](StructureDefinition-genotype.html),
 [Haplotype](StructureDefinition-haplotype.html),
-[Variant](StructureDefinition-variant.html) (or see [Variant Reporting](sequencing.html)),
+[DNA Variant](StructureDefinition-variant.html) (or see [DNA Variant Reporting](sequencing.html)),
+[RNA Variant](StructureDefinition-rna-variant.html),
 [Sequence Phase Relationship](StructureDefinition-sequence-phase-relationship.html)
 
 #### Genomic Implications {#implications}

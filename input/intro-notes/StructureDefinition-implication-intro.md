@@ -1,6 +1,6 @@
 The Genomic Implication profile is an abstract profile for therapeutic and diagnostic implications and molecular consequences. 
 	Implications are relevant information which are derived from the presence of a haplotype, genotype, variant or molecular biomarker.
-This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [Variant Reporting](sequencing.html) portions of this implementation guide.
+This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [DNA Variant Reporting](sequencing.html) portions of this implementation guide.
 
 At the heart of many genomic reports are findings ([variants](StructureDefinition-variant.html), 
 [haplotypes](StructureDefinition-haplotype.html), 

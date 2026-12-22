@@ -26,7 +26,7 @@ Description: "Example for Patient. Supports references to subject for multiple g
 
 Instance: VariantExample
 InstanceOf: DNAVariant
-Description: "Example for Variant NM_004448.4(ERBB2):c.2264_2278del"
+Description: "Example for DNA Variant NM_004448.4(ERBB2):c.2264_2278del"
 * id = "VariantExample"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"
@@ -171,7 +171,7 @@ Description: "Example for Service Request"
 
 Instance: VariantExample1
 InstanceOf: DNAVariant
-Description: "Example for Variant given by HGVS"
+Description: "Example for DNA Variant given by HGVS"
 * id = "VariantExample1"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"
@@ -190,7 +190,7 @@ Description: "Example for Variant given by HGVS"
 
 Instance: VariantExample2
 InstanceOf: DNAVariant
-Description: "Example for genomic Variant given by VCF columns"
+Description: "Example for DNA Variant given by VCF columns"
 * id = "VariantExample2"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"
@@ -845,7 +845,7 @@ Description: "Generic grouping of Genotype observations"
 
 Instance: GrouperEx03
 InstanceOf: Observation
-Description: "Generic grouping of Regions Studied and Variant observations"
+Description: "Generic grouping of Regions Studied and DNA Variant observations"
 * id = "GrouperEx03"
 * category[+].coding = $OBSCAT#laboratory
 * category[+].coding = $DIAGNOSTICSERVICE#GE
@@ -1254,7 +1254,7 @@ Description: "Polygenic Risk Score example"
 
 Instance: Variant-Somatic-Clinical-Trial
 InstanceOf: DNAVariant
-Description: "Example for Somatic Variant and Clinical Trial"
+Description: "Example for Somatic DNA Variant and Clinical Trial"
 * id = "Variant-Somatic-Clinical-Trial"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"
@@ -1423,7 +1423,7 @@ Description: "Example of a Genotype using Pharmvar Haplotypes"
 
 Instance: ISCN-NormalExample
 InstanceOf: DNAVariant
-Description: "Normal example for karyotype Variant expressed in ISCN"
+Description: "Normal example for karyotype DNA Variant expressed in ISCN"
 * id = "ISCN-NormalExample"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"
@@ -1438,7 +1438,7 @@ Description: "Normal example for karyotype Variant expressed in ISCN"
 
 Instance: ISCN-CMLExample
 InstanceOf: DNAVariant
-Description: "Basic example for karyotype Variant expressed in ISCN"
+Description: "Basic example for karyotype DNA Variant expressed in ISCN"
 * id = "ISCN-CMLExample"
 * meta.profile = "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/variant"
 * status = #final "Final"

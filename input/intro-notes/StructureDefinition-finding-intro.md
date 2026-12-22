@@ -11,14 +11,14 @@ The primary focus of genomic testing is making Genomic Findings. These are the f
 [Genomic Finding](StructureDefinition-finding.html),
 [Genotype](StructureDefinition-genotype.html),
 [Haplotype](StructureDefinition-haplotype.html),
-[Variant](StructureDefinition-variant.html) (or see [Variant Reporting](sequencing.html)),
+[Variant](StructureDefinition-variant.html) (or see [DNA Variant Reporting](sequencing.html)),
 [Sequence Phase Relationship](StructureDefinition-sequence-phase-relationship.html)
 
 #### Types of Findings
 
 - [Genotypes](StructureDefinition-genotype.html) describe combinations of genomic variations that together are associated with a particular phenotype - i.e., a specific physical, behavioral, or risk-associated difference associated with the organism whose specimen was tested.
 - [Haplotypes](StructureDefinition-haplotype.html) describe a set of genomic variations that appear on a single strand of DNA - and which are therefore typically inherited together
-- Variants are specific differences or combinations of differences between parts of one or more specimen sequences and the equivalent portions of the reference sequence(s) for that organism. The [Variant Reporting](sequencing.html) section deals with all types of variants detected by formal sequencing, including simple/discrete variants, structural variants and complex variants detected by direct sequencing, shotgun-based sequencing, and array-based testing for specific variants.
+- Variants are specific differences or combinations of differences between parts of one or more specimen sequences and the equivalent portions of the reference sequence(s) for that organism. The [DNA Variant Reporting](sequencing.html) section deals with all types of variants detected by formal sequencing, including simple/discrete variants, structural variants and complex variants detected by direct sequencing, shotgun-based sequencing, and array-based testing for specific variants.
 - [Sequence Phase Relationships](StructureDefinition-sequence-phase-relationship.html) describe the CIS or TRANS relationship of findings.
   
 These categories of observations have relationships. Haplotypes can be identified based on the presence of variants. Genotypes can be identified based on the presence of haplotypes and/or variants. All three can be expressed as a combination of one or more sequences.

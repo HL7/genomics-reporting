@@ -1,6 +1,6 @@
 Instance: RepeatExpansion
 InstanceOf: DNAVariant
-Description: "Repeat Expansion Variant"
+Description: "Repeat Expansion DNA Variant"
 Usage: #example
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -40,7 +40,7 @@ Usage: #example
 
 Instance: MultipleRepeatExpansions
 InstanceOf: DNAVariant
-Description: "Repeat Expansion Variant with multiple motifs"
+Description: "Repeat Expansion DNA Variant with multiple motifs"
 Usage: #example
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

@@ -1,4 +1,4 @@
-This section provides guidance for genomic reporting of patient genetic implications regarding specific conditions (sometimes referred to as phenotypes). This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [Variant Reporting](sequencing.html) portions of this implementation guide.
+This section provides guidance for genomic reporting of patient genetic implications regarding specific conditions (sometimes referred to as phenotypes). This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [DNA Variant Reporting](sequencing.html) portions of this implementation guide.
 
 ### General usage notes
 

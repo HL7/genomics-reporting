@@ -34,6 +34,7 @@
 <artifact id="ValueSet/condition-inheritance-mode-vs" key="ValueSet-condition-inheritance-vs" name="Condition Inheritance Patterns"/>
 <artifact id="ValueSet/dna-change-type-vs" key="ValueSet-dna-change-type" name="DNA Change Type"/>
 <artifact id="ConceptMap/dna-change-type-map" key="ConceptMap-dna-change-type-map" name="DNA Change Type Map"/>
+<artifact id="StructureDefinition/variant" key="StructureDefinition-variant" name="DNA Variant"/>
 <artifact id="StructureDefinition/diagnostic-implication" key="StructureDefinition-diagnostic-implication" name="Diagnostic Implication"/>
 <artifact deprecated="true" key="DiagnosticReport" name="DiagnosticReport"/>
 <artifact id="Observation/EGFR-L858R-molc" key="Observation-EGFR-L858R-molc" name="EGFR-L858R-molc"/>
@@ -205,6 +206,7 @@
 <artifact id="Observation/NTHL1-snv-molc" key="Observation-NTHL1-snv-molc" name="NTHL1-snv-molc"/>
 <artifact id="Observation/NTHL1-snv-var" key="Observation-NTHL1-snv-var" name="NTHL1-snv-var"/>
 <artifact deprecated="true" key="Observation" name="Observation"/>
+<artifact id="StructureDefinition/ordinal-position" key="StructureDefinition-ordinal-position" name="Ordinal Position"/>
 <artifact deprecated="true" id="StructureDefinition/overall-interpretation" key="StructureDefinition-overall-interpretation" name="Overall Interpretation"/>
 <artifact deprecated="true" id="Observation/OverallInterpExample1" key="Observation-OverallInterpExample1" name="OverallInterpExample1"/>
 <artifact deprecated="true" id="Observation/OverallInterpExample2" key="Observation-OverallInterpExample2" name="OverallInterpExample2"/>
@@ -236,7 +238,17 @@
 <artifact id="Observation/Pgx-var-1021" key="Observation-Pgx-var-1021" name="Pgx-var-1021"/>
 <artifact id="CodeSystem/pharmgkb-evidence-level-custom-cs" key="CodeSystem-pharmgkb-evidence-level-custom-cs" name="PharmGKB Evidence Level Example Codes"/>
 <artifact id="Observation/PolyGenicDiagnosticImpExample" key="Observation-PolyGenicDiagnosticImpExample" name="PolyGenicDiagnosticImpExample"/>
-<artifact id="Observation/ROS1-Fusion" key="Observation-ROS1-Fusion" name="ROS1-Fusion"/>
+<artifact id="ValueSet/rna-change-type-vs" key="ValueSet-rna-change-type-vs" name="RNA Change Type"/>
+<artifact id="StructureDefinition/rna-variant" key="StructureDefinition-rna-variant" name="RNA Variant"/>
+<artifact id="ValueSet/rna-variant-method-vs" key="ValueSet-rna-variant-method-vs" name="RNA Variant Method"/>
+<artifact id="Observation/RNAVariant-AR-V7" key="Observation-RNAVariant-AR-V7" name="RNAVariant-AR-V7"/>
+<artifact id="Observation/RNAVariant-EGFR-BRAF" key="Observation-RNAVariant-EGFR-BRAF" name="RNAVariant-EGFR-BRAF"/>
+<artifact id="Observation/RNAVariant-EGFR-RAD51" key="Observation-RNAVariant-EGFR-RAD51" name="RNAVariant-EGFR-RAD51"/>
+<artifact id="Observation/RNAVariant-EGFRvIII" key="Observation-RNAVariant-EGFRvIII" name="RNAVariant-EGFRvIII"/>
+<artifact id="Observation/RNAVariant-FGFR2-unknown-partner" key="Observation-RNAVariant-FGFR2-unknown-partner" name="RNAVariant-FGFR2-unknown-partner"/>
+<artifact id="Observation/RNAVariant-MET-exon14-skipping" key="Observation-RNAVariant-MET-exon14-skipping" name="RNAVariant-MET-exon14-skipping"/>
+<artifact id="Observation/RNAVariant-TPM3-PDGFRB" key="Observation-RNAVariant-TPM3-PDGFRB" name="RNAVariant-TPM3-PDGFRB"/>
+<artifact deprecated="true" id="Observation/ROS1-Fusion" key="Observation-ROS1-Fusion" name="ROS1-Fusion"/>
 <artifact id="Observation/ROS1-Fusion-disease" key="Observation-ROS1-Fusion-disease" name="ROS1-Fusion-disease"/>
 <artifact id="Observation/ROS1-Fusion-therapuDrug" key="Observation-ROS1-Fusion-therapuDrug" name="ROS1-Fusion-therapuDrug"/>
 <artifact id="Observation/ROS1-Fusion-therapuTrial" key="Observation-ROS1-Fusion-therapuTrial" name="ROS1-Fusion-therapuTrial"/>
@@ -282,7 +294,6 @@
 <artifact id="Observation/TxImp06" key="Observation-TxImp06" name="TxImp06"/>
 <artifact id="DocumentReference/UncallableRegions" key="DocumentReference-UncallableRegions" name="UncallableRegions"/>
 <artifact deprecated="true" id="DocumentReference/VCFFile" key="DocumentReference-VCFFile" name="VCFFile"/>
-<artifact id="StructureDefinition/variant" key="StructureDefinition-variant" name="Variant"/>
 <artifact id="ValueSet/variant-confidence-status-vs" key="ValueSet-variant-confidence-status-vs" name="Variant Confidence Status"/>
 <artifact id="CodeSystem/variant-confidence-status-cs" key="CodeSystem-variant-confidence-status-cs" name="Variant Confidence Status Codes"/>
 <artifact deprecated="true" id="ValueSet/variant-inheritance-vs" key="ValueSet-variant-inheritance" name="Variant Inheritances"/>
@@ -315,6 +326,9 @@
 <artifact id="Observation/diagnosticImplication-interact-smn1-smn2" key="Observation-diagnosticImplication-interact-smn1-smn2" name="diagnosticImplication-interact-smn1-smn2"/>
 <artifact id="DiagnosticReport/diagnosticreport-hla-glstring-r4" key="DiagnosticReport-diagnosticreport-hla-glstring-r4" name="diagnosticreport-hla-glstring-r4"/>
 <artifact id="ServiceRequest/eMERGEServiceRequest" key="ServiceRequest-eMERGEServiceRequest" name="eMERGEServiceRequest"/>
+<artifact id="MolecularSequence/egfr-rad51-seg0-egfr" key="MolecularSequence-egfr-rad51-seg0-egfr" name="egfr-rad51-seg0-egfr"/>
+<artifact id="MolecularSequence/egfr-rad51-seg1-rad51" key="MolecularSequence-egfr-rad51-seg1-rad51" name="egfr-rad51-seg1-rad51"/>
+<artifact id="MolecularSequence/egfrviii-rna" key="MolecularSequence-egfrviii-rna" name="egfrviii-rna"/>
 <artifact id="DocumentReference/genomicFileFatherBAM" key="DocumentReference-genomicFileFatherBAM" name="genomicFileFatherBAM"/>
 <artifact id="DocumentReference/genomicFileMotherBAM" key="DocumentReference-genomicFileMotherBAM" name="genomicFileMotherBAM"/>
 <artifact id="DocumentReference/genomicFileProbandBAM" key="DocumentReference-genomicFileProbandBAM" name="genomicFileProbandBAM"/>
@@ -356,6 +370,9 @@
 <artifact id="Observation/therapuDrug1-interact-smn1-smn2" key="Observation-therapuDrug1-interact-smn1-smn2" name="therapuDrug1-interact-smn1-smn2"/>
 <artifact id="Observation/therapuDrug2-interact-smn1-smn2" key="Observation-therapuDrug2-interact-smn1-smn2" name="therapuDrug2-interact-smn1-smn2"/>
 <artifact id="Observation/therapuDrug3-interact-smn1-smn2" key="Observation-therapuDrug3-interact-smn1-smn2" name="therapuDrug3-interact-smn1-smn2"/>
+<artifact id="MolecularSequence/tpm3-pdgfrb-seg0-tpm3" key="MolecularSequence-tpm3-pdgfrb-seg0-tpm3" name="tpm3-pdgfrb-seg0-tpm3"/>
+<artifact id="MolecularSequence/tpm3-pdgfrb-seg1-linker" key="MolecularSequence-tpm3-pdgfrb-seg1-linker" name="tpm3-pdgfrb-seg1-linker"/>
+<artifact id="MolecularSequence/tpm3-pdgfrb-seg2-pdgfrb" key="MolecularSequence-tpm3-pdgfrb-seg2-pdgfrb" name="tpm3-pdgfrb-seg2-pdgfrb"/>
 <artifact id="Device/triodenovo-software" key="Device-triodenovo-software" name="triodenovo-software"/>
 <artifact id="Specimen/tumorSpecimen" key="Specimen-tumorSpecimen" name="tumorSpecimen"/>
 <artifact id="Observation/variant-with-molec-consequences" key="Observation-variant-with-molec-consequences" name="variant-with-molec-consequences"/>
@@ -374,6 +391,7 @@
 <page key="artifacts" name="Artifact List"/>
 <page key="changes" name="Change Log"/>
 <page key="cytogenomics" name="Cytogenomic Reporting"/>
+<page key="sequencing" name="DNA Variant Reporting"/>
 <page key="general" name="General Genomic Reporting"/>
 <page key="background" name="Genomic Background"/>
 <page key="operations" name="Genomic Operations"/>
@@ -383,7 +401,6 @@
 <page key="somatics" name="Somatic Reporting"/>
 <page key="toc" name="Table of Contents"/>
 <page key="downloads" name="Useful Downloads"/>
-<page key="sequencing" name="Variant Reporting"/>
 <page deprecated="true" key="documentation" name="documentation"/>
 <page deprecated="true" key="genomics" name="genomics"/>
 </specification>
