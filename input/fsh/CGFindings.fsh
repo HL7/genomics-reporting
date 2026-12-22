@@ -15,7 +15,7 @@ Description:    "Properties common to genetic findings whose results are express
     chromosome-identifier 0..*
 
 * component[gene-studied] ^short = "Gene Studied"
-* component[gene-studied] ^definition = "The gene(s) on which the variant is located."
+* component[gene-studied] ^definition = "The gene(s) relevant to the finding, e.g. the gene on which a DNA variant is located, or the partner genes of a transcript fusion."
 * component[gene-studied].code = $LNC#48018-6
 * component[gene-studied].code ^short = "48018-6"
 * component[gene-studied].value[x] only CodeableConcept
@@ -100,7 +100,7 @@ Description:    "Details about an assayed DNA variant: a set of changes in the t
 * component[representative-coding-hgvs].code = $LNC#48004-6
 * component[representative-coding-hgvs].code ^short = "48004-6"
 * component[representative-coding-hgvs] ^short = "DNA change (c.HGVS)"
-* component[representative-coding-hgvs] ^definition = "Human Genome Variation Society (HGVS) nomenclature for a single DNA marker. The use of the nomenclature must be extended to describe non-variations (aka. wild types) see samples for wild type examples."
+* component[representative-coding-hgvs] ^definition = "Description of the coding (cDNA) sequence change using a valid HGVS-formatted 'c.' string. HGVS can also describe the absence of a change (wild type); see the examples."
 * component[representative-coding-hgvs].value[x] only CodeableConcept
 * component[representative-coding-hgvs].value[x] 1..1
 * component[representative-coding-hgvs].value[x] from HGVSVS (required) 
@@ -157,7 +157,7 @@ Description:    "Details about an assayed DNA variant: a set of changes in the t
 * component[representative-protein-ref-seq].code = TbdCodesCS#protein-ref-seq
 * component[representative-protein-ref-seq].code ^short = "protein-ref-seq"
 * component[representative-protein-ref-seq] ^short = "Protein Reference Sequence"
-* component[representative-protein-ref-seq] ^definition = "ID of the protein reference sequence, which includes transcribed and non transcribed stretches. It covers the entire protein described."
+* component[representative-protein-ref-seq] ^definition = "ID of the protein reference sequence (e.g. NCBI RefSeq 'NP_...', Ensembl 'ENSP...') against which the amino acid change is described."
 * component[representative-protein-ref-seq].value[x] only CodeableConcept
 * component[representative-protein-ref-seq].value[x] ^short = "Versioned protein reference sequence identifier"
 * component[representative-protein-ref-seq].value[x] ^binding.strength = #example
@@ -167,7 +167,7 @@ Description:    "Details about an assayed DNA variant: a set of changes in the t
 * component[representative-transcript-ref-seq].code = $LNC#51958-7
 * component[representative-transcript-ref-seq].code ^short = "51958-7"
 * component[representative-transcript-ref-seq] ^short = "Reference Transcript"
-* component[representative-transcript-ref-seq] ^definition = "NCBI's RefSeq ('NM_...'), Ensembl ('ENST...'), and LRG ('LRG...' plus 't1' to indicate transcript)"
+* component[representative-transcript-ref-seq] ^definition = "ID of the transcript reference sequence against which the coding (cDNA) change is described, e.g. NCBI RefSeq ('NM_...'), Ensembl ('ENST...'), or LRG ('LRG...' plus 't1' to indicate the transcript)."
 * component[representative-transcript-ref-seq].value[x] only CodeableConcept
 * component[representative-transcript-ref-seq].value[x] ^binding.strength = #example
 * component[representative-transcript-ref-seq].value[x] ^binding.description = "Multiple bindings acceptable (NCBI or LRG)"
@@ -214,7 +214,7 @@ In general, it can be difficult to estimate a copy number from measurements take
 * component[ref-allele].code = $LNC#69547-8
 * component[ref-allele].code ^short = "69547-8"
 * component[ref-allele] ^short = "Genomic Ref Allele"
-* component[ref-allele] ^definition = "Reference values ('normal') examined within the Reference Sequence."
+* component[ref-allele] ^definition = "The genomic reference allele: the contiguous segment of the reference sequence at the variant's location."
 * component[ref-allele].value[x] only string
 * component[ref-allele].value[x] ^short = "Normalized string per the VCF format."
 
@@ -369,7 +369,7 @@ Description:    "Details about an assayed RNA variant, such as a transcript fusi
 * component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type
 * component[rna-coding-change-type].code ^short = "rna-coding-change-type"
 * component[rna-coding-change-type] ^short = "RNA Change Type"
-* component[rna-coding-change-type] ^definition = "Sequence Ontology or NCIt terms that capture the type of RNA variant."
+* component[rna-coding-change-type] ^definition = "Sequence Ontology term(s) that capture the type of RNA variant (e.g. transcript_fusion, exon_loss_variant)."
 * component[rna-coding-change-type].value[x] only CodeableConcept
 * component[rna-coding-change-type].value[x] 1..1
 * component[rna-coding-change-type].value[x] from RNAChangeTypeVS (extensible)
@@ -406,7 +406,7 @@ Description:    "Details about an assayed RNA variant, such as a transcript fusi
 * component[fusion-exon-boundary].code = $NCIT#C185255 "Exon of Interest Number"
 * component[fusion-exon-boundary].code ^short = "C185255"
 * component[fusion-exon-boundary] ^short = "Fusion Exon Boundary"
-* component[fusion-exon-boundary] ^definition = "The number of the exon at a fusion partner's junction boundary."
+* component[fusion-exon-boundary] ^definition = "The number of the exon at a fusion partner's junction boundary. Use the ordinal-position extension to say which partner the exon belongs to."
 * component[fusion-exon-boundary] ^comment = "An exon number only means something on a specific transcript. Exon-boundary is relative to transcripts in r.HGVS. Use ordinal-position to say which fusion partner the exon belongs to (0 = most 5′)."
 * component[fusion-exon-boundary].value[x] only integer
 * component[fusion-exon-boundary].value[x] 1..1
@@ -529,7 +529,7 @@ Description:    "This profile is used to represent laboratory measurements of hu
     gene-studied 0..* and 
     biomarker-category 0..*
 * component[gene-studied] ^short = "Gene Studied"
-* component[gene-studied] ^definition = "The gene(s) directly or indirectly assessed by the biomarker."
+* component[gene-studied] ^definition = "The gene(s) relevant to the finding, e.g. the gene on which a DNA variant is located, or the partner genes of a transcript fusion."
 * component[gene-studied].code = $LNC#48018-6
 * component[gene-studied].code ^short = "48018-6"
 * component[gene-studied].value[x] only CodeableConcept

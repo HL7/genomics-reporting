@@ -11,7 +11,7 @@ Description: "Used to reference a GenomicStudy profile"
 Extension:   GenomicStudyAnalysisExt
 Id:          genomic-study-analysis-ext
 Title:      "Genomic Study Analysis Extension"
-Description: "Used to transmit the one or more analysis per GenomimcStudy"
+Description: "Used to reference one or more analyses (Genomic Study Analysis) performed as part of a Genomic Study."
 * ^context[+].type = #element
 * ^context[=].expression = "Procedure"
 * value[x] only Reference(GenomicStudyAnalysis)
@@ -19,7 +19,7 @@ Description: "Used to transmit the one or more analysis per GenomimcStudy"
 Extension:   GenomicStudyReferrerExt
 Id:          genomic-study-referrer-ext
 Title:      "Genomic Study Referrer Extension"
-Description: "Used to reference to the referrer of the study"
+Description: "Used to reference the healthcare professional who referred the study."
 * ^context[+].type = #element
 * ^context[=].expression = "Procedure"
 * value[x] only Reference(Practitioner or PractitionerRole)
@@ -99,7 +99,7 @@ Description: "Defines the types of alterations detectable by a given genomic ana
 * ^context[+].type = #element
 * ^context[=].expression = "Procedure"
 * value[x] only CodeableConcept
-* value[x] ^short = "SNV | MNV | delins | gene_fusion | ... (many)"
+* value[x] ^short = "SNV | MNV | delins | transcript_fusion | ... (many)"
 * valueCodeableConcept from GenomicStudyChangeTypeVS (preferred)
 
 Extension:   GenomicStudyAnalysisGenomeBuild
@@ -114,7 +114,7 @@ Description: "Defines the genome build for a genomic analysis"
 Extension:      GenomicStudyAnalysisInput
 Id:             genomic-study-analysis-input
 Title:         "Genomic Study Analysis Input"
-Description:   "Genomic Study Analysis Input"
+Description:   "Inputs for the analysis event (e.g. data files), with their type and what generated them."
 * ^context[+].type = #element
 * ^context[=].expression = "Procedure"
 * extension contains
@@ -133,7 +133,7 @@ Description:   "Genomic Study Analysis Input"
 Extension:      GenomicStudyAnalysisOutput
 Id:             genomic-study-analysis-output
 Title:         "Genomic Study Analysis Output"
-Description:   "Genomic Study Analysis Output"
+Description:   "Outputs of the analysis event (e.g. data files), with their type."
 * ^context[+].type = #element
 * ^context[=].expression = "Procedure"
 * extension contains
@@ -244,7 +244,7 @@ Description: "Defines the regions studied, regions called, and regions deemed un
 Extension:      GenomicStudyAnalysisDevice
 Id:             genomic-study-analysis-device
 Title:         "Genomic Study Analysis Device"
-Description:   "Genomic Study Analysis Device"
+Description:   "Devices used for the analysis (e.g. instruments, software), with or without specifying their function."
 * ^context[+].type = #element
 * ^context[=].expression = "Procedure"
 * extension contains

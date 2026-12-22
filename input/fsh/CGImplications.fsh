@@ -93,7 +93,7 @@ Description:    "Observation stating a diagnostic annotation (e.g. disease risk)
     predicted-phenotype 0..* and
     mode-of-inheritance        0..1
 * component[predicted-phenotype] ^short = "Predicted phenotype"
-* component[predicted-phenotype] ^definition = "An observable characteristic (e.g., condition; disease) of an individual, as predicted by the presence of associated molecular finding(s)associated with the variant.  A code set is not specified, but it is ideal to use terms related to medical findings. Some examples are SNOMED CT descendants of 'Clinical finding' (404684003), ICD-10-CM chapters 1-18 (codes starting with letters A-R), and/or all of Human Phenotype Ontology (HPO). For example, if an individual's variant is associated with Type I Ehlers-Danlos syndrome, a valid response from SNOMED CT would be 'Ehlers-Danlos syndrome, type 1 (code 83470009)'."
+* component[predicted-phenotype] ^definition = "An observable characteristic (e.g., condition; disease) of an individual, as predicted by the presence of the associated molecular finding(s).  A code set is not specified, but it is ideal to use terms related to medical findings. Some examples are SNOMED CT descendants of 'Clinical finding' (404684003), ICD-10-CM chapters 1-18 (codes starting with letters A-R), and/or all of Human Phenotype Ontology (HPO). For example, if an individual's variant is associated with Type I Ehlers-Danlos syndrome, a valid response from SNOMED CT would be 'Ehlers-Danlos syndrome, type 1 (code 83470009)'."
 * component[predicted-phenotype].code = $LNC#81259-4
 * component[predicted-phenotype].code ^short = "81259-4"
 * component[predicted-phenotype].value[x] only CodeableConcept
@@ -145,7 +145,7 @@ Description:    "Observation stating a therapeutic annotation (e.g. drug suscept
 * component[phenotypic-treatment-context].code = $LNC#81259-4
 * component[phenotypic-treatment-context].code ^short = "81259-4"
 * component[phenotypic-treatment-context] ^short = "Phenotypic treatment context"
-* component[phenotypic-treatment-context] ^definition = "A condition whose treatment in medication-assessed or therapy-assessed is contextually impacted by the variant. A code set is not specified, but it is ideal to use terms related to medical findings. Some examples are SNOMED CT descendants of 'Clinical finding' (404684003), ICD-10-CM chapters 1-18 (codes starting with letters A-R), and all of Human Phenotype Ontology (HPO). For example, if an individual's variant affects the efficacy of imatinib in non-small cell lung cancer, a valid response from SNOMED CT would be 'Non-small cell lung cancer (code 254637007)'."
+* component[phenotypic-treatment-context] ^definition = "A condition whose treatment in medication-assessed or therapy-assessed is contextually impacted by the associated molecular finding(s). A code set is not specified, but it is ideal to use terms related to medical findings. Some examples are SNOMED CT descendants of 'Clinical finding' (404684003), ICD-10-CM chapters 1-18 (codes starting with letters A-R), and all of Human Phenotype Ontology (HPO). For example, if an individual's variant affects the efficacy of imatinib in non-small cell lung cancer, a valid response from SNOMED CT would be 'Non-small cell lung cancer (code 254637007)'."
 * component[phenotypic-treatment-context].value[x] only CodeableConcept
 * component[phenotypic-treatment-context].value[x] ^binding.strength = #example
 * component[phenotypic-treatment-context].value[x] ^binding.description = "Binding not yet defined (examples: SNOMED CT Clinical findings, ICD-10-CM chapters 1-18, HPO terms)"
@@ -181,6 +181,7 @@ Parent:         Task
 Id:             medication-recommendation
 Title:          "Medication Recommendation"
 Description:    "Task proposing medication recommendations based on the implications of genomic findings."
+* . ^definition = "Task proposing medication recommendations based on the implications of genomic findings."
 * ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
 * status 1..1
 * status = $TASKSTATUS#requested
@@ -195,6 +196,7 @@ Parent:         Task
 Id:             followup-recommendation
 Title:          "Followup Recommendation"
 Description:    "Task proposing a follow-up that is recommended based on the implications of genomic findings."
+* . ^definition = "Task proposing a follow-up that is recommended based on the implications of genomic findings."
 * ^copyright = "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc."
 * status 1..1
 * status = $TASKSTATUS#requested
@@ -234,7 +236,7 @@ Description:    "Profile for communicating the calculated or predicted effect of
 * component[coding-hgvs].code = $LNC#48004-6
 * component[coding-hgvs].code ^short = "48004-6"
 * component[coding-hgvs] ^short = "DNA change (c.HGVS)"
-* component[coding-hgvs] ^definition = "Human Genome Variation Society (HGVS) nomenclature for a single DNA marker. The use of the nomenclature must be extended to describe non-variations (aka. wild types) see samples for wild type examples."
+* component[coding-hgvs] ^definition = "Description of the coding (cDNA) sequence change using a valid HGVS-formatted 'c.' string. HGVS can also describe the absence of a change (wild type); see the examples."
 * component[coding-hgvs].value[x] only CodeableConcept
 * component[coding-hgvs].value[x] 1..1
 * component[coding-hgvs].value[x] from HGVSVS (required) 
@@ -243,7 +245,7 @@ Description:    "Profile for communicating the calculated or predicted effect of
 * component[transcript-ref-seq].code = $LNC#51958-7
 * component[transcript-ref-seq].code ^short = "51958-7"
 * component[transcript-ref-seq] ^short = "Reference Transcript"
-* component[transcript-ref-seq] ^definition = "NCBI's RefSeq ('NM_...'), Ensembl ('ENST...'), and LRG ('LRG...' plus 't1' to indicate transcript)"
+* component[transcript-ref-seq] ^definition = "ID of the transcript reference sequence against which the coding (cDNA) change is described, e.g. NCBI RefSeq ('NM_...'), Ensembl ('ENST...'), or LRG ('LRG...' plus 't1' to indicate the transcript)."
 * component[transcript-ref-seq].value[x] only CodeableConcept
 * component[transcript-ref-seq].value[x] ^binding.strength = #example
 * component[transcript-ref-seq].value[x] ^binding.description = "Multiple bindings acceptable (NCBI or LRG)"
@@ -262,7 +264,7 @@ Description:    "Profile for communicating the calculated or predicted effect of
 * component[protein-ref-seq].code = TbdCodesCS#protein-ref-seq
 * component[protein-ref-seq].code ^short = "protein-ref-seq"
 * component[protein-ref-seq] ^short = "Protein Reference Sequence"
-* component[protein-ref-seq] ^definition = "ID of the protein reference sequence, which includes transcribed and non transcribed stretches. It covers the entire protein described."
+* component[protein-ref-seq] ^definition = "ID of the protein reference sequence (e.g. NCBI RefSeq 'NP_...', Ensembl 'ENSP...') against which the amino acid change is described."
 * component[protein-ref-seq].value[x] only CodeableConcept
 * component[protein-ref-seq].value[x] ^short = "Versioned protein reference sequence identifier"
 * component[protein-ref-seq].value[x] ^binding.strength = #example
@@ -282,7 +284,7 @@ Description:    "Profile for communicating the calculated or predicted effect of
 * component[functional-effect].code = TbdCodesCS#functional-effect
 * component[functional-effect].code ^short = "functional-effect"
 * component[functional-effect] ^short = "Functional Effect"
-* component[functional-effect] ^definition = "A predicted or observed effect of a variant on the ability of its gene(s) or protein product(s) to function."
+* component[functional-effect] ^definition = "A calculated or predicted effect of a variant on the ability of its gene(s) or protein product(s) to function."
 * component[functional-effect].value[x] only CodeableConcept
 * component[functional-effect].value[x] 1..1
 * component[functional-effect].value[x] ^short = "gain of function | loss of function | loss of heterozygosity | decreased transcript level | increased transcipt level | dominant negative variant | ... (more)"
@@ -316,7 +318,7 @@ Description:    "Profile for communicating miscellaneous genomic annotations tha
 * component[population-allele-frequency].code = $LNC#92821-8
 * component[population-allele-frequency].code ^short = "population-allele-frequency"
 * component[population-allele-frequency] ^short = "Population Allele Frequency"
-* component[population-allele-frequency] ^definition = "The observed rate of appearance a frequency has in a given sample population"
+* component[population-allele-frequency] ^definition = "The frequency of an allele in a given population, as observed in a sample of that population."
 * component[population-allele-frequency].value[x] only Quantity
 * component[population-allele-frequency].value[x] 1..1
 

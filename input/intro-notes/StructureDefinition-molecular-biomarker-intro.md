@@ -4,7 +4,7 @@ The term '**biomarker**' is broad, encompassing observable characteristics that 
 
 The `code` is bound to the [Molecular Biomarker Codes](ValueSet-molecular-biomarker-code-vs.html) ValueSet. It is *not* a comprehensive list of biomarkers and only provides representative examples drawn from LOINC and NCI Thesaurus.
 
-Where the biomarker is a proxy or higher level abstraction for one or more underlying genetic observations, the `derivedFrom` attribute can be used to reference the source variant(s), haplotype(s) and/or genotype(s).
+Where the biomarker is a proxy or higher level abstraction for one or more underlying genetic observations, the `derivedFrom` attribute can be used to reference the source DNA variant(s), RNA variant(s), haplotype(s) and/or genotype(s).
 
 Component '`gene-studied`' is an optional and repeating field for representing the gene or genes from which the observed substance is derived.
 

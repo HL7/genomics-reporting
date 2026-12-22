@@ -1,8 +1,9 @@
 The Genomic Implication profile is an abstract profile for therapeutic and diagnostic implications and molecular consequences. 
-	Implications are relevant information which are derived from the presence of a haplotype, genotype, variant or molecular biomarker.
-This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [DNA Variant Reporting](sequencing.html) portions of this implementation guide.
+	Implications are relevant information which are derived from the presence of a haplotype, genotype, DNA or RNA variant, or molecular biomarker.
+This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [DNA Variant Reporting](sequencing.html) portions of this implementation guide, and, for RNA variants, on the [RNA Variant](StructureDefinition-rna-variant.html) page.
 
-At the heart of many genomic reports are findings ([variants](StructureDefinition-variant.html), 
+At the heart of many genomic reports are findings ([DNA variants](StructureDefinition-variant.html), 
+[RNA variants](StructureDefinition-rna-variant.html), 
 [haplotypes](StructureDefinition-haplotype.html), 
 [genotypes](StructureDefinition-genotype.html), 
 [biomarkers](StructureDefinition-molecular-biomarker.html)) and annotations derived from those findings ([diagnostic implications](StructureDefinition-diagnostic-implication.html), 
@@ -15,7 +16,7 @@ At the heart of many genomic reports are findings ([variants](StructureDefinitio
 
 This profile defines a common set of elements for other Implications:
 
-- `derivedFrom` is a required field that provides an explicit reference from an implication to the variant(s) / haplotype(s) / genotype(s) / molecular biomarker(s) from which the implication is derived.
+- `derivedFrom` is a required field that provides an explicit reference from an implication to the DNA variant(s) / RNA variant(s) / haplotype(s) / genotype(s) / molecular biomarker(s) from which the implication is derived. Molecular consequences are derived from DNA variants, not RNA variants.
 - `workflow-relatedArtifact (base extension) (component)` supports conveying references to citations, supporting documentation and other information relevant to the asserted implication, such as documentation which applies to the full implication Observation or to the component level information specific to the component's code and value (such as documentation supporting a specific clinical significance or evidence level value).
 - `evidence-level (component)` indicates the strength of the evidence behind the asserted implication.
 - `clinical-significance (component)` indicates the clinical impact of an implication.

@@ -88,6 +88,8 @@ Description:    "Genomic profile of DiagnosticReport."
     and $hla-genotyping-results-glstring named hla-genotyping-results-glstring 0..1
     and $workflow-relatedArtifact named workflow-relatedArtifact 0..*
 * extension[GenomicReportNote] ^short = "Comments about the report that also contain a coded type"
+* extension[hla-genotyping-results-allele-database] ^definition = "The allele database (e.g. a release of IMGT/HLA) used to name the reported HLA alleles."
+* extension[hla-genotyping-results-glstring] ^definition = "The HLA genotyping results expressed as a GL String (Genotype List String), which encodes alleles, genotypes and their ambiguity."
 * extension[GenomicReportNote] ^requirements = "Need to be able to provide free text additional information. Notes SHALL NOT contain information which can be captured in a structured way."
 * extension[GenomicReportNote] ^comment = """
 May include general statements about the report, or statements about significant, unexpected or unreliable results values, or information about its source when relevant to its interpretation.
