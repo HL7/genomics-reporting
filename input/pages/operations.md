@@ -28,6 +28,8 @@ In scope are clinical genomics operations. In the future, operations supporting 
   </tbody>
 </table>
 
+None of these operations search for or return [RNA Variant](StructureDefinition-rna-variant.html) observations.
+
 #### Operation Descriptions {#OperationDescriptions}
 
 | Operation | Description |
@@ -90,8 +92,6 @@ Cited groups need not be static lists of patients. A group may be constructed dy
 [FHIR Search](http://hl7.org/fhir/r4/search.html) defines general AND/OR logic in FHIR queries: A logical 'AND' is achieved by repeating a query parameter (e.g. '/Patient?language=FR&language=NL'), whereas a logical 'OR' is achieved via a comma-separated list of values for a single query parameter (e.g. '/Patient?language=FR,NL'). Unless stated otherwise, all FHIR Genomics Operations support 'OR' logic, and only support 'AND' logic for date fields (e.g. '...&testDateRange=ge2020-06-01&testDateRange=le2020-08-01'). Parameters that have a cardinality greater than one can be populated with a comma-separated list of values that represent a logical 'OR'.
 
 #### Simple vs. Structural variant operations {#simple-structural}
-
-The variant operations search and return DNA variants ([DNA Variant](StructureDefinition-variant.html) observations). They do not search [RNA Variant](StructureDefinition-rna-variant.html) observations.
 
 While sources vary in how they differentiate simple vs. structural variants, here we differentiate based on endpoint precision. Simple variant operations (find-subject-variants, find-subject-specific-variants) assume precise endpoints and return variants in a '[VCF-like](sequencing.html#variants-defined-by-multiple-components-vcf-like)' format, with 'exact-start-end' coordinates. Structural variant operations (find-subject-structural-intersecting-variants, find-subject-structural-subsuming-variants) assume imprecise endpoints and return variants per [structural variant reporting guidelines](sequencing.html#representing-structural-variants) with 'outer-start-end' and 'inner-start-end' coordinates.
 
