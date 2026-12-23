@@ -283,17 +283,26 @@ InstanceOf: RNAVariant
 Description: "Example for ROS1 Fusion, an RNA Variant found by RNA analysis, as typically reported in PDF, without necessarily declaring a particular fusion partner"
 Usage: #example
 * status = #final "Final"
-* category[labCategory] = $OBSCAT#laboratory
+* code = TbdCodesCS#rna-variant-assessment "RNA Variant Assessment"
+* category[labCategory] = $OBSCAT#laboratory "Laboratory"
+* category[geCategory] = $DIAGNOSTICSERVICE#GE "Genetics"
 * method = $NCIT#C192768 "RNA Sequence Analysis"
 * subject = Reference(Patient/somaticPatient)
 * effectiveDateTime = "2023-02-01"
 * performer[+] = Reference(pathologistPractitioner)
 * valueCodeableConcept = $LNC#LA9633-4 "Present"
 * component[gene-studied].valueCodeableConcept = $HGNCID#HGNC:10261 "ROS1"
+* component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].extension[ordinal-position].valueUnsignedInt = 1
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001886 "transcript_fusion"
-* component[variation-code].valueCodeableConcept.text = "ROS1 Fusion"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
+* component[variation-code][+].valueCodeableConcept.text = "?::ROS1"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
+* component[variation-code][+].valueCodeableConcept = $NCIT#C212861 "ROS1 Fusion Gene"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
+* component[variation-code][=].valueCodeableConcept.text = "ROS1 Fusion"
 * component[genomic-source-class].valueCodeableConcept = $LNC#LA6684-0 "Somatic"
+* component[genomic-source-class].code = $LNC#48002-0 "Genomic source class"
 
 Instance: NOTCH1-significance
 InstanceOf: DiagnosticImplication

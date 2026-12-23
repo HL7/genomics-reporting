@@ -3,9 +3,10 @@
 // Molecular Sequence (R4 MolecularSequence), it is included and referenced from derivedFrom.
 
 RuleSet: RNAVariantExampleCommon
+* code = TbdCodesCS#rna-variant-assessment "RNA Variant Assessment"
 * status = #final
-* category[labCategory] = $OBSCAT#laboratory
-* category[geCategory] = $DIAGNOSTICSERVICE#GE
+* category[labCategory] = $OBSCAT#laboratory "Laboratory"
+* category[geCategory] = $DIAGNOSTICSERVICE#GE "Genetics"
 * subject = Reference(ExamplePatient)
 * effectiveDateTime = "2026-10-28"
 * performer = Reference(ExampleLab)
@@ -23,11 +24,15 @@ Usage: #example
 * identifier.value = "4162"
 * method = $NCIT#C101293 "Next Generation Sequencing"
 * component[gene-studied][+].valueCodeableConcept = $HGNCID#HGNC:3236 "EGFR"
+* component[gene-studied][=].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied][=].extension[ordinal-position].valueUnsignedInt = 0
 * component[gene-studied][+].valueCodeableConcept = $HGNCID#HGNC:1097 "BRAF"
+* component[gene-studied][=].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied][=].extension[ordinal-position].valueUnsignedInt = 1
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001886 "transcript_fusion"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
 * component[variation-code].valueCodeableConcept.text = "EGFR::BRAF"
+* component[variation-code].code = $LNC#81252-9 "Discrete genetic variant"
 
 // ---------------------------------------------------------------------------
 // 2. EGFRvIII (exon 2-7 deletion, glioma)
@@ -42,10 +47,15 @@ Usage: #example
 * method = $NCIT#C124261 "Whole Transcriptome Sequencing"
 * derivedFrom = Reference(egfrviii-rna)
 * component[gene-studied].valueCodeableConcept = $HGNCID#HGNC:3236 "EGFR"
+* component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[rna-hgvs].valueCodeableConcept = $HGVS#"NM_005228.5:r.89_889del" "NM_005228.5:r.89_889del"
+* component[rna-hgvs].code = TbdCodesCS#rna-hgvs "RNA Change (r.HGVS)"
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001572 "exon_loss_variant"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
 * component[variation-code][+].valueCodeableConcept.text = "EGFRvIII"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 * component[variation-code][+].valueCodeableConcept = $NCIT#C101139 "EGFR NM_005228.3:c.89_889del"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 * component[reading-frame-preserved].valueBoolean = true
 
 Instance: egfrviii-rna
@@ -74,10 +84,15 @@ Usage: #example
 * identifier.value = "320"
 * method = $NCIT#C124261 "Whole Transcriptome Sequencing"
 * component[gene-studied].valueCodeableConcept = $HGNCID#HGNC:7029 "MET"
+* component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[rna-hgvs].valueCodeableConcept = $HGVS#"NM_000245.4:r.2888_3028del" "NM_000245.4:r.2888_3028del"
+* component[rna-hgvs].code = TbdCodesCS#rna-hgvs "RNA Change (r.HGVS)"
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001572 "exon_loss_variant"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
 * component[variation-code][+].valueCodeableConcept.text = "MET Exon 14 skipping"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 * component[variation-code][+].valueCodeableConcept = $NCIT#C131179 "MET Exon 14 Skipping Mutation"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 * component[reading-frame-preserved].valueBoolean = true
 
 // ---------------------------------------------------------------------------
@@ -92,10 +107,15 @@ Usage: #example
 * identifier.value = "358"
 * method = $NCIT#C124261 "Whole Transcriptome Sequencing"
 * component[gene-studied].valueCodeableConcept = $HGNCID#HGNC:644 "AR"
+* component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[rna-hgvs].valueCodeableConcept = $HGVS#"NC_000023.11(NM_000044.6):r.1886_*6778delins1885+8547_1885+9949" "NC_000023.11(NM_000044.6):r.1886_*6778delins1885+8547_1885+9949"
+* component[rna-hgvs].code = TbdCodesCS#rna-hgvs "RNA Change (r.HGVS)"
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001576 "transcript_variant"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
 * component[variation-code][+].valueCodeableConcept.text = "AR-V7"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 * component[variation-code][+].valueCodeableConcept = $NCIT#C128292 "Androgen Receptor Splice Variant 3"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 
 // ---------------------------------------------------------------------------
 // 5. FGFR2::? (unknown 3' partner)
@@ -109,9 +129,12 @@ Usage: #example
 * identifier.value = "4684"
 * method = $NCIT#C124261 "Whole Transcriptome Sequencing"
 * component[gene-studied].valueCodeableConcept = $HGNCID#HGNC:3689 "FGFR2"
+* component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].extension[ordinal-position].valueUnsignedInt = 0
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001886 "transcript_fusion"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
 * component[variation-code].valueCodeableConcept.text = "FGFR2::?"
+* component[variation-code].code = $LNC#81252-9 "Discrete genetic variant"
 
 // ---------------------------------------------------------------------------
 // 6. EGFR::RAD51 e24::e4 (junction-only assay)
@@ -126,13 +149,19 @@ Usage: #example
 * method = $NCIT#C18136 "Reverse Transcriptase-Polymerase Chain Reaction"
 * derivedFrom = Reference(egfr-rad51-seg0-egfr)
 * component[gene-studied][+].valueCodeableConcept = $HGNCID#HGNC:3236 "EGFR"
+* component[gene-studied][=].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied][=].extension[ordinal-position].valueUnsignedInt = 0
 * component[gene-studied][+].valueCodeableConcept = $HGNCID#HGNC:9817 "RAD51"
+* component[gene-studied][=].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied][=].extension[ordinal-position].valueUnsignedInt = 1
 * component[rna-hgvs].valueCodeableConcept = $HGVS#"NM_005228.5:r.?_2946::NM_002875.5:r.226_?" "NM_005228.5:r.?_2946::NM_002875.5:r.226_?"
+* component[rna-hgvs].code = TbdCodesCS#rna-hgvs "RNA Change (r.HGVS)"
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001886 "transcript_fusion"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
 * component[variation-code][+].valueCodeableConcept.text = "EGFR::RAD51 e24::e4"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 * component[variation-code][+].valueCodeableConcept.text = "NM_005228.5(EGFR):e.24::NM_002875.5(RAD51):e.4"
+* component[variation-code][=].code = $LNC#81252-9 "Discrete genetic variant"
 * component[reading-frame-preserved].valueBoolean = true
 * component[fusion-exon-boundary][+].valueInteger = 24
 * component[fusion-exon-boundary][=].extension[ordinal-position].valueUnsignedInt = 0
@@ -171,18 +200,24 @@ Usage: #example
 * method = $NCIT#C158252 "Targeted Transcriptome Sequencing"
 * derivedFrom = Reference(tpm3-pdgfrb-seg0-tpm3)
 * component[gene-studied][+].valueCodeableConcept = $HGNCID#HGNC:12012 "TPM3"
+* component[gene-studied][=].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied][=].extension[ordinal-position].valueUnsignedInt = 0
 * component[gene-studied][+].valueCodeableConcept = $HGNCID#HGNC:8804 "PDGFRB"
+* component[gene-studied][=].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied][=].extension[ordinal-position].valueUnsignedInt = 1
 * component[rna-hgvs].valueCodeableConcept = $HGVS#"NM_152263.4:r.-82_775::aggcucccuugg::NM_002609.4:r.1580_*1924" "NM_152263.4:r.-82_775::aggcucccuugg::NM_002609.4:r.1580_*1924"
+* component[rna-hgvs].code = TbdCodesCS#rna-hgvs "RNA Change (r.HGVS)"
 * component[rna-coding-change-type].valueCodeableConcept = $SEQONT#SO:0001886 "transcript_fusion"
+* component[rna-coding-change-type].code = TbdCodesCS#rna-coding-change-type "RNA Change Type"
 * component[variation-code].valueCodeableConcept.text = "NM_152263.4(TPM3):e.1_8::AGGCTCCCTTGG::NM_002609.4(PDGFRB):e.11_23"
+* component[variation-code].code = $LNC#81252-9 "Discrete genetic variant"
 * component[reading-frame-preserved].valueBoolean = true
 * component[fusion-exon-boundary][+].valueInteger = 8
 * component[fusion-exon-boundary][=].extension[ordinal-position].valueUnsignedInt = 0
 * component[fusion-exon-boundary][+].valueInteger = 11
 * component[fusion-exon-boundary][=].extension[ordinal-position].valueUnsignedInt = 1
 * component[fusion-inserted-sequence-at-junction].valueString = "AGGCTCCCTTGG"
+* component[fusion-inserted-sequence-at-junction].code = TbdCodesCS#fusion-inserted-sequence-at-junction "Fusion Inserted Sequence at Junction"
 
 Instance: tpm3-pdgfrb-seg0-tpm3
 InstanceOf: MolecularSequence
