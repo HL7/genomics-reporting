@@ -28,6 +28,8 @@ In scope are clinical genomics operations. In the future, operations supporting 
   </tbody>
 </table>
 
+None of these operations search for or return [RNA Variant](StructureDefinition-rna-variant.html) observations.
+
 #### Operation Descriptions {#OperationDescriptions}
 
 | Operation | Description |
@@ -111,7 +113,7 @@ A zero-based coordinate system has an inclusive start and an exclusive end. For 
 
 #### Expectation of normalized variant search {#normalization}
 
-Optionality in the Variant profile allows for different implementations to represent variants in different ways. For instance, the following variant representations are synonymous:
+Optionality in the DNA Variant profile allows for different implementations to represent variants in different ways. For instance, the following variant representations are synonymous:
 
 - component:variation-code: ClinVar ID = 237860
 - component:dna-chg: HGVS = NM_001195798.2:c.12G>A

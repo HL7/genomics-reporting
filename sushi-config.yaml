@@ -21,6 +21,7 @@ description: Guidelines for reporting of clinical genomics results using HL7 FHI
 license: CC0-1.0
 fhirVersion: 4.0.1
 parameters:
+  auto-oid-root: 2.16.840.1.113883.4.642.40.111
   apply-publisher: true
   apply-version: true
   shownav: 'true'
@@ -43,7 +44,7 @@ pages:
     title: General Genomic Reporting
     generation: markdown
   sequencing.html:
-    title: Variant Reporting
+    title: DNA Variant Reporting
     generation: markdown
   cytogenomics.html:
     title: Cytogenomic Reporting

@@ -26,7 +26,7 @@ Usage: #example
 
 
 Instance: Inline-Instance-for-complexVariant-nonHGVS-1
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -51,7 +51,7 @@ Usage: #inline
 
 
 Instance: Inline-Instance-for-complexVariant-nonHGVS-2
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

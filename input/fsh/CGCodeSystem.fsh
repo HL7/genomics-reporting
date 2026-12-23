@@ -17,7 +17,7 @@ Description: "These codes are 'TBD' codes, meaning they are important concepts b
 * ^caseSensitive = true
 * ^experimental = true
 * #associated-therapy "Associated Therapy" "The non-medication therapy (procedure) associated with this implication."
-* #molecular-consequence "Molecular Consequence" "The calculated or observed effect of a DNA variant on its downstream transcript and, if applicable, ensuing protein sequence."
+* #molecular-consequence "Molecular Consequence" "The calculated or predicted effect of a DNA variant on its downstream transcript and, if applicable, ensuing protein sequence."
 * #feature-consequence "Feature Consequence" "The structural implications of a variant (e.g. the variant disrupts a regulatory region, the variant is an inframe insertion)."
 * #diagnostic-implication "Diagnostic Implication" "An observation linking a genomic finding with a knowledge base, providing context that may aid in diagnosing a patient with a particular phenotype or condition."
 * #therapeutic-implication "Therapeutic Implication" "An observation linking a genomic finding with a knowledge base, providing potential evidence of an interaction with a specified medication or non-medicinal therapy. Ramifications may include alterations in drug metabolism (or pharmacokinetics) that determine the concentration of the drug, prodrug, and/or break-down products over time; alterations in drug efficacy (or pharmacodynamics) that determine how effective a drug is at a given concentration; alterations that alter the risk of adverse drug events, or other types of implications that indicate altered responsiveness to other types of therapies."
@@ -33,6 +33,10 @@ Description: "These codes are 'TBD' codes, meaning they are important concepts b
 * #conservation-score "Conservation Score" "The conservation score calculated for a genomic position or region indicating evolutionary conservation."
 * #annotation-pipeline "Annotation Pipeline" "The name of the data pipeline that processed the genomic data file"
 * #knowledge-base "Knowledge Base" "The database from which the annotation is derived"
+* #rna-variant-assessment "RNA Variant Assessment" "An assessment of an assayed RNA variant, such as a transcript fusion, an abnormal splicing isoform, or an aberrant transcript isoform."
+* #rna-hgvs "RNA Change (r.HGVS)" "Description of an RNA change using a valid HGVS-formatted 'r.' string."
+* #rna-coding-change-type "RNA Change Type" "The type of RNA variant observed (e.g. transcript fusion, exon loss)."
+* #fusion-inserted-sequence-at-junction "Fusion Inserted Sequence at Junction" "Nucleotides inserted between the fusion partners at the junction of a transcript fusion."
 
 CodeSystem: ClinVarEvidenceLevelCustomCS
 Id: clinvar-evidence-level-custom-cs

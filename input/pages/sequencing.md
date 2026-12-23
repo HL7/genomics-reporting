@@ -1,10 +1,10 @@
-This guide introduces Observation profiles to report results of tests that involve sequencing the DNA, RNA or amino acid chains of specimens. This includes direct sequencing, shotgun sequencing, array-based variant testing, and other mechanisms. See the [scope](index.html) and [overview](background.html) sections for more details.
+This guide introduces Observation profiles to report results of tests that involve sequencing the DNA, RNA or amino acid chains of specimens. This includes direct sequencing, shotgun sequencing, array-based variant testing, and other mechanisms. See the [scope](index.html) and [overview](background.html) sections for more details. This page covers DNA variants; for assayed RNA variants, such as transcript fusions, see the [RNA Variant](StructureDefinition-rna-variant.html) profile page.
 
-Currently, there is one profile used to model most variant information: [Variant](StructureDefinition-variant.html). In future versions of this implementation guide, HL7 may subdivide Variant into multiple sub-profiles with more specific purpose.
+Assayed DNA variants are modeled with the [DNA Variant](StructureDefinition-variant.html) profile.
 
-### Variant Profile Scope {#VariantOverview}
+### DNA Variant Profile Scope {#VariantOverview}
 
-The purpose of the [Variant](StructureDefinition-variant.html) Observation profile is to capture genomic data elements fulfilling the following three purposes:
+The purpose of the [DNA Variant](StructureDefinition-variant.html) Observation profile is to capture genomic data elements fulfilling the following three purposes:
 
 1. To **define** a variant of interest, which could be a simple, well understood change from a reference sequence, or one of several types of structural variations with uncertain endpoints.
 2. To **contextualize** the observation of the defined variant (e.g., presence or absence in the sample and determinations of state or inheritance).
@@ -106,7 +106,7 @@ Note that many other properties associated with contextualizing the observed var
 
 ### Annotating Variants {#AnnotationComponents}
 
-This implementation guide defines several components on [Variant](StructureDefinition-variant.html) that can be used to provide helpful cross references and low-level annotations - annotations completely determined by the molecular change and calculable for example by NCBI.
+This implementation guide defines several components on [DNA Variant](StructureDefinition-variant.html) that can be used to provide helpful cross references and low-level annotations - annotations completely determined by the molecular change and calculable for example by NCBI.
 
 | Annotational Component | Example Value | Note |
 |------------------------|---------------|------|
@@ -179,7 +179,7 @@ If there is a need to be explicit about both alleles at a given location, one ca
 
 ### Additional variant attributes {#flexibility}
 
-If implementers have additional variant annotations, the Variant profile is defined to allow flexibility. See the section on [flexibility](general.html#flexibility) for additional guidance, especially the guidance for the Open Slicing allowed on `Observation.component`.
+If implementers have additional variant annotations, the DNA Variant profile is defined to allow flexibility. See the section on [flexibility](general.html#flexibility) for additional guidance, especially the guidance for the Open Slicing allowed on `Observation.component`.
 
 ### Higher-Level Variant Categorization {#HighLevelCategory}
 

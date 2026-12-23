@@ -8,7 +8,7 @@ As mentioned in the [principles](index.html#principles) section of the introduct
 
 ### Observation-genetics {#observation}
 
-The Observation-genetics profiles in [STU3](https://hl7.org/fhir/stu3/genomics.html#observation-genetics) and [R4](https://hl7.org/fhir/R4/genomics.html#observation-genetics) largely map to [Variant](StructureDefinition-variant.html), though some more complex annotations are handled as separate "Implications" (see [Diagnostic Implication](StructureDefinition-diagnostic-implication.html) and [Therapeutic Implication](StructureDefinition-therapeutic-implication.html)). Previous extensions are mostly handled as Observation components.
+The Observation-genetics profiles in [STU3](https://hl7.org/fhir/stu3/genomics.html#observation-genetics) and [R4](https://hl7.org/fhir/R4/genomics.html#observation-genetics) largely map to [DNA Variant](StructureDefinition-variant.html), though some more complex annotations are handled as separate "Implications" (see [Diagnostic Implication](StructureDefinition-diagnostic-implication.html) and [Therapeutic Implication](StructureDefinition-therapeutic-implication.html)). Previous extensions are mostly handled as Observation components.
 
 ### Sequence -> MolecularSequence Resource {#sequence}
 

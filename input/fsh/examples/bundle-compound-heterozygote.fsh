@@ -25,7 +25,7 @@ Usage: #example
 * entry[=].request.url = "Patient"
 
 Instance: Inline-Instance-for-compound-heterozygote-1
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -43,7 +43,7 @@ Usage: #inline
 
 
 Instance: Inline-Instance-for-compound-heterozygote-2
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

@@ -12,7 +12,7 @@ Reporting is typically done on the specimen's DNA (chromosomal or occasionally m
 
 Because DNA, RNA and even amino acid sequences can be exceptionally long - and are virtually the same for long stretches within a given species - reporting is typically done on the basis of differences between the sequence observed in the tested specimen and the sequence in a **reference sequence**. Such differences are called **variations**. They are not usually reported as a complete enumeration of the whole sequence of interest. This approach is also used because clinical relevance of genomic tests is based on the presence of divergence from the norm. Note that a sequence might still be relevant even if it is unchanged from the reference.
 
-Observed genomic findings (such as wild type, single variants, and co-occurring variants) can be collectively expressed as haplotypes and genotypes. Haplotypes describe a set of genomic findings that appear on a single DNA molecule. Genotypes describe combinations of haplotypes or variations at similar positions across both parental chromosomes. See [Variant Reporting](sequencing.html) for more information.
+Observed genomic findings (such as wild type, single variants, and co-occurring variants) can be collectively expressed as haplotypes and genotypes. Haplotypes describe a set of genomic findings that appear on a single DNA molecule. Genotypes describe combinations of haplotypes or variations at similar positions across both parental chromosomes. See [DNA Variant Reporting](sequencing.html) for more information.
 
 ### Key Reporting Elements
 

@@ -1,4 +1,6 @@
 ### Molecular Consequence Use Case
+
+A molecular consequence is a calculated or predicted effect of a DNA variant. An assayed (observed) RNA change, such as a transcript fusion or exon skipping found by RNA testing, is not a molecular consequence; it is reported with the [RNA Variant](StructureDefinition-rna-variant.html) profile.
   
 A given variant can have multiple transcript-specific predicted molecular consequences. Clinical applications such as rare disease variant discovery, clinical trial matching, and the determination of therapeutic options for cancer patients may need to examine each predicted consequence as part of a variant filtration and prioritization process.
 
@@ -26,7 +28,7 @@ This next figure shows a VCF row. A variant in the ODF2L gene has been annotated
 
 These following examples correspond to the annotated VCF row.
 
-- [Variant](Observation-variant-with-molec-consequences.html) (includes population allele frequency)
+- [DNA Variant](Observation-variant-with-molec-consequences.html) (includes population allele frequency)
 - [Molecular consequence 1](Observation-molec-conseq1.html) (includes LOF prediction)
 - [Molecular consequence 2](Observation-molec-conseq2.html)
 - [Molecular consequence 3](Observation-molec-conseq3.html)

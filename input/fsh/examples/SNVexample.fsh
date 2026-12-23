@@ -1,6 +1,6 @@
 Instance: SNVexample
-InstanceOf: Variant
-Description: "Example Variant"
+InstanceOf: DNAVariant
+Description: "Example DNA Variant"
 Usage: #example
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

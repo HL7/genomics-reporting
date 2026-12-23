@@ -163,7 +163,7 @@ Usage: #inline
 * component.valueCodeableConcept = $HGNCID#HGNC:2623 "CYP2C9"
 
 Instance: variant-1-pgx-example
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -189,7 +189,7 @@ Usage: #inline
 * component[=].valueRange.high.value = 55227977
 
 Instance: variant-2-pgx-example
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

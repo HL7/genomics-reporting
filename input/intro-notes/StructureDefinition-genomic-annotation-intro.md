@@ -4,7 +4,7 @@ Where the HL7 Clinical Genomics committee has identified specific use cases (e.g
 
 ### General usage notes
 
-The genomic annotation profile can be used to annotate variants, haplotypes, genotypes, or molecular biomarkers 
+The genomic annotation profile can be used to annotate DNA or RNA variants, haplotypes, genotypes, or molecular biomarkers 
 with miscellaneous associations. For example, this profile can be used to assert the population allele frequency of a given variant.
 
 Useful components include those that are broadly applicable to a number of annotations (e.g. component:knowledge-base), and those that are specific to a given type of annotation (e.g. component:population-allele-frequency):
@@ -16,7 +16,7 @@ Useful components include those that are broadly applicable to a number of annot
 - **component:conservation-score**: a specific type of annotation that indicates how much a specific DNA sequence or protein residue has remained unchanged across the evolutionary history of different species. High conservation scores indicate that a region is likely under strong selective pressure, meaning mutations in that region are detrimental to the organism's survival and reproduction. This component can use the [knowledgebase-ancestry-group](StructureDefinition-knowledgebase-ancestry-group.html) extension to further characterize the applicable population.
 - **extension:knowledgebase-ancestry-group**: The [knowledgebase-ancestry-group](StructureDefinition-knowledgebase-ancestry-group.html) extension can be used to characterize the ancestry of the population from which a given annotation was derived. The extension is optional, and is considered unknown if not included. To indicate that an annotation is based on all assessed individuals, one can populate the extension with "ALL".
 
-As with all implications, the explicit reference to the variant(s)/haplotype(s)/genotype(s)/molecular biomarker(s) being annotated must be provided in the Observation.derivedFrom field.
+As with all implications, the explicit reference to the DNA variant(s)/RNA variant(s)/haplotype(s)/genotype(s)/molecular biomarker(s) being annotated must be provided in the Observation.derivedFrom field.
 
 ### evidence-level versus clinical-significance
 	

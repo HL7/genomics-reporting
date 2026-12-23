@@ -69,7 +69,7 @@ Description:    "Indicates whether two entities are in Cis (same strand) or Tran
 // * derivedFrom ^slicing.description = "Slice based on the profile"
 * derivedFrom contains variant 0..* and 
     haplotype 0..*
-* derivedFrom[variant] only Reference(Variant)
+* derivedFrom[variant] only Reference(DNAVariant)
 * derivedFrom[variant] ^short = "Variant in the relationship"
 * derivedFrom[haplotype] only Reference(Haplotype)
 * derivedFrom[haplotype] ^short = "Haplotype in the relationship"
@@ -88,6 +88,8 @@ Description:    "Genomic profile of DiagnosticReport."
     and $hla-genotyping-results-glstring named hla-genotyping-results-glstring 0..1
     and $workflow-relatedArtifact named workflow-relatedArtifact 0..*
 * extension[GenomicReportNote] ^short = "Comments about the report that also contain a coded type"
+* extension[hla-genotyping-results-allele-database] ^definition = "The allele database (e.g. a release of IMGT/HLA) used to name the reported HLA alleles."
+* extension[hla-genotyping-results-glstring] ^definition = "The HLA genotyping results expressed as a GL String (Genotype List String), which encodes alleles, genotypes and their ambiguity."
 * extension[GenomicReportNote] ^requirements = "Need to be able to provide free text additional information. Notes SHALL NOT contain information which can be captured in a structured way."
 * extension[GenomicReportNote] ^comment = """
 May include general statements about the report, or statements about significant, unexpected or unreliable results values, or information about its source when relevant to its interpretation.
@@ -119,6 +121,7 @@ Note that in contrast this extension, the supportingInfo extension references ot
     therapeutic-implication 0..* and
 	molecular-consequence 0..* and
     variant 0..* and
+    rna-variant 0..* and
     sequence-phase-relation 0..* and 
     genotype 0..* and 
     haplotype 0..* and
@@ -129,8 +132,10 @@ Note that in contrast this extension, the supportingInfo extension references ot
 * result[therapeutic-implication] ^short = "Therapeutic Implication"
 * result[molecular-consequence] only Reference(MolecularConsequence)
 * result[molecular-consequence] ^short = "Molecular Consequence"
-* result[variant] only Reference(Variant)
-* result[variant] ^short = "Variant"
+* result[variant] only Reference(DNAVariant)
+* result[variant] ^short = "DNA Variant"
+* result[rna-variant] only Reference(RNAVariant)
+* result[rna-variant] ^short = "RNA Variant"
 * result[sequence-phase-relation] only Reference(SequencePhaseRelationship)
 * result[sequence-phase-relation] ^short = "Sequence Phase Relationship"
 * result[genotype] only Reference(Genotype)

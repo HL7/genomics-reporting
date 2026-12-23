@@ -1,6 +1,6 @@
 Instance: variant-with-molec-consequences
-InstanceOf: Variant
-Description: "Variant with molecular consequences"
+InstanceOf: DNAVariant
+Description: "DNA Variant with molecular consequences"
 Usage: #example
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

@@ -1,8 +1,9 @@
 The Genomic Implication profile is an abstract profile for therapeutic and diagnostic implications and molecular consequences. 
-	Implications are relevant information which are derived from the presence of a haplotype, genotype, variant or molecular biomarker.
-This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [Variant Reporting](sequencing.html) portions of this implementation guide.
+	Implications are relevant information which are derived from the presence of a haplotype, genotype, DNA or RNA variant, or molecular biomarker.
+This portion of the implementation guide relies on the content in the [General Genomic Reporting](general.html) and [DNA Variant Reporting](sequencing.html) portions of this implementation guide, and, for RNA variants, on the [RNA Variant](StructureDefinition-rna-variant.html) page.
 
-At the heart of many genomic reports are findings ([variants](StructureDefinition-variant.html), 
+At the heart of many genomic reports are findings ([DNA variants](StructureDefinition-variant.html), 
+[RNA variants](StructureDefinition-rna-variant.html), 
 [haplotypes](StructureDefinition-haplotype.html), 
 [genotypes](StructureDefinition-genotype.html), 
 [biomarkers](StructureDefinition-molecular-biomarker.html)) and annotations derived from those findings ([diagnostic implications](StructureDefinition-diagnostic-implication.html), 
@@ -15,14 +16,14 @@ At the heart of many genomic reports are findings ([variants](StructureDefinitio
 
 This profile defines a common set of elements for other Implications:
 
-- `derivedFrom` is a required field that provides an explicit reference from an implication to the variant(s) / haplotype(s) / genotype(s) / molecular biomarker(s) from which the implication is derived.
+- `derivedFrom` is a required field that provides an explicit reference from an implication to the DNA variant(s) / RNA variant(s) / haplotype(s) / genotype(s) / molecular biomarker(s) from which the implication is derived. Molecular consequences are derived from DNA variants, not RNA variants.
 - `workflow-relatedArtifact (base extension) (component)` supports conveying references to citations, supporting documentation and other information relevant to the asserted implication, such as documentation which applies to the full implication Observation or to the component level information specific to the component's code and value (such as documentation supporting a specific clinical significance or evidence level value).
 - `evidence-level (component)` indicates the strength of the evidence behind the asserted implication.
 - `clinical-significance (component)` indicates the clinical impact of an implication.
 - `knowledge-base (component)` indicates the database from which the annotation is derived. Annotations are obtained from different knowledge bases (e.g. [Clinvar](https://www.ncbi.nlm.nih.gov/clinvar/), [gnomAD](https://gnomad.broadinstitute.org/), [1000 Genomes](https://www.internationalgenome.org/)). Knowledge bases continue to evolve, with new ones being developed, and existing ones being updated/revised.
 - `annotation-pipeline (component)` indicates the name of the data pipeline that processed the genomic data file.
 
-#### evidence-level versus clinical-significance
+### evidence-level versus clinical-significance
 
 **evidence-level**: The amount of observed support for the association between an implication and a variant / haplotype / genotype / biomarker. There are dozens if not hundreds of evidence-level value sets, generally providing an ordinal range of codes from low evidence (e.g. 'predicted', 'case report', '1-star') to high evidence (e.g. 'professional society guideline', 'expert panel consensus', '1A').
 
@@ -41,7 +42,7 @@ Examples of other code sets for evidence-level and clinical-significance:
 - [CIViC Evidence](https://civic.readthedocs.io/en/latest/model/evidence/overview.html)
 - [CIViC Significance](https://civic.readthedocs.io/en/latest/model/evidence/significance.html)
 
-#### Differentiating AND vs OR
+### Differentiating AND vs OR
 
 There are several cases where it is necessary to differentiate 'AND' conditions (e.g. both drug X AND drug Y, in combination, are indicated in the presence of a variant) vs. 'OR' conditions (e.g., either drug X OR drug Y are indicated in the presence of a variant).
 

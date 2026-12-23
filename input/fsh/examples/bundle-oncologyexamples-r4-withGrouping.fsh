@@ -247,7 +247,7 @@ Usage: #inline
 * component[biomarker-category].valueCodeableConcept.coding = MolecularBiomarkerOntologyCS#molgen "molecular sequence adjacent category"
 
 Instance: Inline-Instance-for-oncologyexamples-r4-withGrouping-6
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -269,7 +269,7 @@ Usage: #inline
 * component[=].valueCodeableConcept = $HGNCID#JAK2 "JAK2"
 
 Instance: Inline-Instance-for-oncologyexamples-r4-withGrouping-7
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory
@@ -291,7 +291,7 @@ Usage: #inline
 * component[=].valueCodeableConcept = $HGNCID#KDR "KDR"
 
 Instance: Inline-Instance-for-oncologyexamples-r4-withGrouping-8
-InstanceOf: Variant
+InstanceOf: DNAVariant
 Usage: #inline
 * status = #final
 * category[labCategory] = $OBSCAT#laboratory

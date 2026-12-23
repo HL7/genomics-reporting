@@ -5,14 +5,15 @@ Genomics is a rapidly evolving area of healthcare that involves complex data str
 This guide covers many aspects of genomic data reporting, including:
 
 - Representation of simple discrete variants, structural variants including copy number variants, complex variants as well as gross variations such as extra or missing chromosomes
+- Representation of assayed RNA variants, such as transcript fusions, abnormal splicing isoforms and aberrant transcript isoforms
 - Representation of both known variants as well as fully describing de novo variations
 - Germline and somatic variations
 - Relevance of identified variations from the perspective of disease pathology, pharmacogenomics, transplant suitability (e.g., HLA typing), etc.
-- Full and partial DNA sequencing, including whole genome and exome studies
+- Full and partial DNA and RNA sequencing, including whole genome, exome and transcriptome studies
 
 ### How to Use this Guide {#how-to-use-this-guide}
 
-This implementation guide is organized into a set of sections. All implementers intending to do clinical genomic reporting should read the [General Genomic Reporting](general.html) and the [Variant Reporting](sequencing.html) sections. To understand the key profiles in this IG, as well as their relationship to one another, start with the General Genomics Reporting section. Those new to FHIR should review the Understanding FHIR section below.
+This implementation guide is organized into a set of sections. All implementers intending to do clinical genomic reporting should read the [General Genomic Reporting](general.html) and the [DNA Variant Reporting](sequencing.html) sections, and, for RNA variants, the [RNA Variant](StructureDefinition-rna-variant.html) page. To understand the key profiles in this IG, as well as their relationship to one another, start with the General Genomics Reporting section. Those new to FHIR should review the Understanding FHIR section below.
 
 The remaining sections provide support for more specialized types of reporting. If your system is involved with genomic reports in a particular area, then read through that section of the implementation guide for further guidance.
 
@@ -20,7 +21,8 @@ The remaining sections provide support for more specialized types of reporting. 
 |---------|-------------|
 | [Background](background.html) | Introduces some of the key genomics terms and relationships that should be understood by those implementing this specification. |
 | [General Genomic Reporting](general.html) | Overall guidance in using the profiles and transactions defined in this guide. Guidance and examples for the general structure of genomic reports, how to report overall interpretations and how to report genotypes, haplotypes, and different types of variants. |
-| [Variant Reporting](sequencing.html) | Guidance on expressing information about variants gleaned from various sequencing approaches including direct sequencing, shotgun sequencing, array-based testing, etc. |
+| [DNA Variant Reporting](sequencing.html) | Guidance on expressing information about DNA variants gleaned from various sequencing approaches including direct sequencing, shotgun sequencing, array-based testing, etc. |
+| [RNA Variant Reporting](StructureDefinition-rna-variant.html) | Guidance on expressing information about assayed RNA variants, such as transcript fusions, exon skipping and aberrant transcript isoforms, found by RNA testing such as RNA sequencing or RT-PCR. |
 | [Pharmacogenomic Reporting](pharmacogenomics.html) | Guidance and examples related to genomic testing done for the purpose of assessing genomic variations' implication on the use of medications - both for oncology and for general patient treatment. |
 | [Somatic Reporting](somatics.html) | Guidance related to genomic testing done on somatic (non-germline) tissues, including assessments of tumors. |
 | [Histocompatibility Reporting](histocompatibility.html) | Guidance related to genomic testing done for histocompatibility and immunogenomics assessments, including HLA typing. |
